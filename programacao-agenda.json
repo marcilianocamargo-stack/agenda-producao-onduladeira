@@ -3242,26 +3242,6 @@
       "chave": "OF:263710"
     },
     {
-      "id": "p266522_1x140",
-      "cliente": "TOLECAIXAS",
-      "lote": "TOLECAIXAS 1406 P",
-      "po": "PW40B",
-      "of": "263713",
-      "oc": "251126",
-      "dataPedido": "25/11/2026",
-      "ml": 775.2,
-      "kg": 299.9,
-      "qtdePedido": 1140.0,
-      "largura": 0.53,
-      "comprimento": 1.36,
-      "vinco": "x",
-      "bobina": 1100.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263713"
-    },
-    {
       "id": "p126717_337py",
       "cliente": "FORBOX",
       "lote": "FORBOX 1407",
@@ -27735,6 +27715,30 @@
       "chapasProduzidas": 465,
       "chapasPedido": 440,
       "saldoChapas": 25
+    },
+    {
+      "id": "p266522_1x140",
+      "cliente": "TOLECAIXAS",
+      "lote": "TOLECAIXAS 1406 P",
+      "po": "PW40B",
+      "of": "263713",
+      "oc": "251126",
+      "dataPedido": "25/11/2026",
+      "ml": 775.2,
+      "kg": 299.9,
+      "qtdePedido": 1140.0,
+      "largura": 0.53,
+      "comprimento": 1.36,
+      "vinco": "x",
+      "bobina": 1100.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263713",
+      "dataProduzido": "2026-11-28T12:00:00Z",
+      "chapasProduzidas": 1165,
+      "chapasPedido": 1140,
+      "saldoChapas": 25
     }
   ],
   "paradas": [
@@ -27745,7 +27749,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-11-28T16:41:40.076263Z",
+    "atualizadoEm": "2026-11-28T17:06:47.829878Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -48657,6 +48661,18 @@
           "chapasProduzidas": 2330,
           "saldo": 184,
           "pct": 108.6,
+          "concluido": true,
+          "dataRelatorio": "2026-11-28",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263713",
+          "oc": "251126",
+          "medida": "0,530 X 1,360",
+          "chapasPedido": 1140,
+          "chapasProduzidas": 1165,
+          "saldo": 25,
+          "pct": 102.2,
           "concluido": true,
           "dataRelatorio": "2026-11-28",
           "arquivo": "producao-historico.json (tempo real)"
