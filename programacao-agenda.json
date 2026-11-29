@@ -4502,26 +4502,6 @@
       "chave": "OF:263805"
     },
     {
-      "id": "p423353_13u3c",
-      "cliente": "SÃO MIGUEL",
-      "lote": "SÃO MIGUEL 1421 P",
-      "po": "P45B",
-      "of": "263803",
-      "oc": "1460",
-      "dataPedido": "19/10/2026",
-      "ml": 305.0,
-      "kg": 135.8,
-      "qtdePedido": 1000.0,
-      "largura": 0.61,
-      "comprimento": 0.61,
-      "vinco": "x",
-      "bobina": 1250.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263803"
-    },
-    {
       "id": "p750682_6opmb",
       "cliente": "ABAPEL EMBALAGENS",
       "lote": "ABAPEL EMBALAGENS 1423",
@@ -27755,6 +27735,30 @@
       "chapasProduzidas": 10215,
       "chapasPedido": 10000,
       "saldoChapas": 215
+    },
+    {
+      "id": "p423353_13u3c",
+      "cliente": "SÃO MIGUEL",
+      "lote": "SÃO MIGUEL 1421 P",
+      "po": "P45B",
+      "of": "263803",
+      "oc": "1460",
+      "dataPedido": "19/10/2026",
+      "ml": 305.0,
+      "kg": 135.8,
+      "qtdePedido": 1000.0,
+      "largura": 0.61,
+      "comprimento": 0.61,
+      "vinco": "x",
+      "bobina": 1250.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263803",
+      "dataProduzido": "2026-11-28T12:00:00Z",
+      "chapasProduzidas": 1335,
+      "chapasPedido": 1000,
+      "saldoChapas": 335
     }
   ],
   "paradas": [
@@ -27765,7 +27769,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-11-28T19:56:41.952250Z",
+    "atualizadoEm": "2026-11-28T21:11:47.085194Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -34655,6 +34659,18 @@
           "chapasProduzidas": 550,
           "saldo": 50,
           "pct": 110.0,
+          "concluido": true,
+          "dataRelatorio": "2026-11-28",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263803",
+          "oc": "1460",
+          "medida": "0,610 X 0,610",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 1335,
+          "saldo": 335,
+          "pct": 133.5,
           "concluido": true,
           "dataRelatorio": "2026-11-28",
           "arquivo": "producao-historico.json (tempo real)"
