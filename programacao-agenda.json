@@ -4462,26 +4462,6 @@
       "chave": "OF:263792"
     },
     {
-      "id": "p285891_85x2y",
-      "cliente": "RENOVAPEL",
-      "lote": "RENOVAPEL 1420",
-      "po": "P45B",
-      "of": "263793",
-      "oc": "20",
-      "dataPedido": "27/11/2026",
-      "ml": 125.6,
-      "kg": 59.1,
-      "qtdePedido": 500.0,
-      "largura": 0.322,
-      "comprimento": 1.005,
-      "vinco": "86x150x86",
-      "bobina": 1350.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263793"
-    },
-    {
       "id": "p855035_onfpu",
       "cliente": "RENOVAPEL",
       "lote": "RENOVAPEL 1420",
@@ -27759,6 +27739,30 @@
       "chapasProduzidas": 1335,
       "chapasPedido": 1000,
       "saldoChapas": 335
+    },
+    {
+      "id": "p285891_85x2y",
+      "cliente": "RENOVAPEL",
+      "lote": "RENOVAPEL 1420",
+      "po": "P45B",
+      "of": "263793",
+      "oc": "20",
+      "dataPedido": "27/11/2026",
+      "ml": 125.6,
+      "kg": 59.1,
+      "qtdePedido": 500.0,
+      "largura": 0.322,
+      "comprimento": 1.005,
+      "vinco": "86x150x86",
+      "bobina": 1350.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263793",
+      "dataProduzido": "2026-11-28T12:00:00Z",
+      "chapasProduzidas": 515,
+      "chapasPedido": 500,
+      "saldoChapas": 15
     }
   ],
   "paradas": [
@@ -27769,7 +27773,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-11-28T21:11:47.085194Z",
+    "atualizadoEm": "2026-11-28T21:16:40.326357Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -46243,6 +46247,18 @@
           "pct": 167.7,
           "concluido": true,
           "dataRelatorio": "2026-11-25",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263793",
+          "oc": "20",
+          "medida": "0,322 X 1,005",
+          "chapasPedido": 500,
+          "chapasProduzidas": 515,
+          "saldo": 15,
+          "pct": 103.0,
+          "concluido": true,
+          "dataRelatorio": "2026-11-28",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
