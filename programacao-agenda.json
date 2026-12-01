@@ -3942,26 +3942,6 @@
       "chave": "OF:263780"
     },
     {
-      "id": "p604228_g55sr",
-      "cliente": "RENOVAPEL",
-      "lote": "RENOVAPEL 1420",
-      "po": "P45B",
-      "of": "263794",
-      "oc": "20",
-      "dataPedido": "27/11/2026",
-      "ml": 192.5,
-      "kg": 81.5,
-      "qtdePedido": 550.0,
-      "largura": 0.58,
-      "comprimento": 0.7,
-      "vinco": "x",
-      "bobina": 1200.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263794"
-    },
-    {
       "id": "p478797_ku0ry",
       "cliente": "RENOVAPEL",
       "lote": "RENOVAPEL 1420",
@@ -29611,6 +29591,30 @@
       "chapasProduzidas": 1095,
       "chapasPedido": 700,
       "saldoChapas": 395
+    },
+    {
+      "id": "p604228_g55sr",
+      "cliente": "RENOVAPEL",
+      "lote": "RENOVAPEL 1420",
+      "po": "P45B",
+      "of": "263794",
+      "oc": "20",
+      "dataPedido": "27/11/2026",
+      "ml": 192.5,
+      "kg": 81.5,
+      "qtdePedido": 550.0,
+      "largura": 0.58,
+      "comprimento": 0.7,
+      "vinco": "x",
+      "bobina": 1200.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263794",
+      "dataProduzido": "2026-12-01T12:00:00Z",
+      "chapasProduzidas": 1440,
+      "chapasPedido": 1300,
+      "saldoChapas": 140
     }
   ],
   "paradas": [
@@ -29621,7 +29625,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-01T18:26:50.604592Z",
+    "atualizadoEm": "2026-12-01T19:06:53.849595Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -48338,18 +48342,6 @@
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
-          "of": "263794",
-          "oc": "20",
-          "medida": "0,580 X 0,700",
-          "chapasPedido": 1300,
-          "chapasProduzidas": 355,
-          "saldo": -945,
-          "pct": 27.3,
-          "concluido": false,
-          "dataRelatorio": "2026-11-30",
-          "arquivo": "producao-historico.json (tempo real)"
-        },
-        {
           "of": "263796",
           "oc": "20",
           "medida": "0,388 X 1,125",
@@ -48371,6 +48363,18 @@
           "pct": 102.0,
           "concluido": true,
           "dataRelatorio": "2026-11-30",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263794",
+          "oc": "20",
+          "medida": "0,580 X 0,700",
+          "chapasPedido": 1300,
+          "chapasProduzidas": 1440,
+          "saldo": 140,
+          "pct": 110.8,
+          "concluido": true,
+          "dataRelatorio": "2026-12-01",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
