@@ -4502,26 +4502,6 @@
       "chave": "OF:263824"
     },
     {
-      "id": "p451466_gvsf0",
-      "cliente": "FAVINCO EMBALAGENS",
-      "lote": "FAVINCO EMBALAGENS 1425 P",
-      "po": "P50B",
-      "of": "263826",
-      "oc": "186",
-      "dataPedido": "26/11/2026",
-      "ml": 315.0,
-      "kg": 167.7,
-      "qtdePedido": 1000.0,
-      "largura": 0.686,
-      "comprimento": 0.63,
-      "vinco": "140x406x140",
-      "bobina": 1400.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263826"
-    },
-    {
       "id": "p873524_qay78",
       "cliente": "FAVINCO EMBALAGENS",
       "lote": "FAVINCO EMBALAGENS 1425 P",
@@ -29291,6 +29271,30 @@
       "chapasProduzidas": 2510,
       "chapasPedido": 2000,
       "saldoChapas": 510
+    },
+    {
+      "id": "p451466_gvsf0",
+      "cliente": "FAVINCO EMBALAGENS",
+      "lote": "FAVINCO EMBALAGENS 1425 P",
+      "po": "P50B",
+      "of": "263826",
+      "oc": "186",
+      "dataPedido": "26/11/2026",
+      "ml": 315.0,
+      "kg": 167.7,
+      "qtdePedido": 1000.0,
+      "largura": 0.686,
+      "comprimento": 0.63,
+      "vinco": "140x406x140",
+      "bobina": 1400.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263826",
+      "dataProduzido": "2026-12-01T12:00:00Z",
+      "chapasProduzidas": 1000,
+      "chapasPedido": 1000,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -29301,7 +29305,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-01T09:11:44.279821Z",
+    "atualizadoEm": "2026-12-01T09:16:47.292447Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -42739,6 +42743,18 @@
           "pct": 100.1,
           "concluido": true,
           "dataRelatorio": "2026-11-30",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263826",
+          "oc": "186",
+          "medida": "0,686 X 0,630",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 1000,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-01",
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
