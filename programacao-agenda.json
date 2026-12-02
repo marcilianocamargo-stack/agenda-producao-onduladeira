@@ -3142,26 +3142,6 @@
       "chave": "OF:263743"
     },
     {
-      "id": "p541399_hfpfk",
-      "cliente": "IPE EMBALAGENS",
-      "lote": "IPE EMBALAGENS - PCBOX EMBALAGE",
-      "po": "P25B",
-      "of": "263745",
-      "oc": "1988",
-      "dataPedido": "25/11/2026",
-      "ml": 307.5,
-      "kg": 129.9,
-      "qtdePedido": 300.0,
-      "largura": 0.66,
-      "comprimento": 2.05,
-      "vinco": "x",
-      "bobina": 1350.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263745"
-    },
-    {
       "id": "p733725_wx99p",
       "cliente": "IPE EMBALAGENS",
       "lote": "IPE EMBALAGENS - PCBOX EMBALAGE",
@@ -29675,6 +29655,30 @@
       "chapasProduzidas": 140,
       "chapasPedido": 140,
       "saldoChapas": 0
+    },
+    {
+      "id": "p541399_hfpfk",
+      "cliente": "IPE EMBALAGENS",
+      "lote": "IPE EMBALAGENS - PCBOX EMBALAGE",
+      "po": "P25B",
+      "of": "263745",
+      "oc": "1988",
+      "dataPedido": "25/11/2026",
+      "ml": 307.5,
+      "kg": 129.9,
+      "qtdePedido": 300.0,
+      "largura": 0.66,
+      "comprimento": 2.05,
+      "vinco": "x",
+      "bobina": 1350.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263745",
+      "dataProduzido": "2026-12-02T12:00:00Z",
+      "chapasProduzidas": 300,
+      "chapasPedido": 300,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -29685,7 +29689,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-02T08:37:00.439876Z",
+    "atualizadoEm": "2026-12-02T08:41:52.932949Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -38839,6 +38843,18 @@
           "medida": "0,660 X 1,385",
           "chapasPedido": 140,
           "chapasProduzidas": 140,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-02",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263745",
+          "oc": "1988",
+          "medida": "0,660 X 2,050",
+          "chapasPedido": 300,
+          "chapasProduzidas": 300,
           "saldo": 0,
           "pct": 100.0,
           "concluido": true,
