@@ -5242,26 +5242,6 @@
       "chave": "OF:263885"
     },
     {
-      "id": "p788663_0vyvd",
-      "cliente": "IPE EMBALAGENS",
-      "lote": "IPE - PCBOX 1411",
-      "po": "P25B",
-      "of": "263886",
-      "oc": "1996",
-      "dataPedido": "30/11/2026",
-      "ml": 374.3,
-      "kg": 165.3,
-      "qtdePedido": 1000.0,
-      "largura": 0.46,
-      "comprimento": 1.123,
-      "vinco": "108x244x108",
-      "bobina": 1400.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263886"
-    },
-    {
       "id": "p189208_g3ltk",
       "cliente": "IPE EMBALAGENS",
       "lote": "IPE - PCBOX 1411",
@@ -29639,6 +29619,30 @@
       "chapasProduzidas": 1060,
       "chapasPedido": 1000,
       "saldoChapas": 60
+    },
+    {
+      "id": "p788663_0vyvd",
+      "cliente": "IPE EMBALAGENS",
+      "lote": "IPE - PCBOX 1411",
+      "po": "P25B",
+      "of": "263886",
+      "oc": "1996",
+      "dataPedido": "30/11/2026",
+      "ml": 374.3,
+      "kg": 165.3,
+      "qtdePedido": 1000.0,
+      "largura": 0.46,
+      "comprimento": 1.123,
+      "vinco": "108x244x108",
+      "bobina": 1400.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263886",
+      "dataProduzido": "2026-12-01T12:00:00Z",
+      "chapasProduzidas": 1020,
+      "chapasPedido": 1000,
+      "saldoChapas": 20
     }
   ],
   "paradas": [
@@ -29649,7 +29653,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-01T23:01:58.527139Z",
+    "atualizadoEm": "2026-12-01T23:11:47.787972Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -38697,6 +38701,18 @@
           "chapasProduzidas": 1060,
           "saldo": 60,
           "pct": 106.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-01",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263886",
+          "oc": "1996",
+          "medida": "0,460 X 1,123",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 1020,
+          "saldo": 20,
+          "pct": 102.0,
           "concluido": true,
           "dataRelatorio": "2026-12-01",
           "arquivo": "producao-historico.json (tempo real)"
