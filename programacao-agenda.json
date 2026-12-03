@@ -5462,6 +5462,26 @@
       "chave": "OF:263919"
     },
     {
+      "id": "p602755_vi57x",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1437 P",
+      "po": "P25B",
+      "of": "263978",
+      "oc": "45",
+      "dataPedido": "03/12/2026",
+      "ml": 1200.0,
+      "kg": 460.8,
+      "qtdePedido": 1000.0,
+      "largura": 1.2,
+      "comprimento": 1.2,
+      "vinco": "x",
+      "bobina": 1250.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263978"
+    },
+    {
       "id": "p889106_egspn",
       "cliente": "CARPEL",
       "lote": "CARPEL 1438 P",
@@ -31261,7 +31281,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-03T17:06:51.711673Z",
+    "atualizadoEm": "2026-12-03T17:21:50.746538Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
