@@ -3262,26 +3262,6 @@
       "chave": "OF:263815"
     },
     {
-      "id": "p729829_295mh",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY EMBALAGENS 1424",
-      "po": "P25B",
-      "of": "263816",
-      "oc": "271126",
-      "dataPedido": "27/11/2026",
-      "ml": 211.5,
-      "kg": 84.1,
-      "qtdePedido": 500.0,
-      "largura": 0.414,
-      "comprimento": 1.269,
-      "vinco": "153x108x153",
-      "bobina": 1300.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263816"
-    },
-    {
       "id": "p318712_ad9rt",
       "cliente": "CARPEL",
       "lote": "CARPEL 1426",
@@ -5240,26 +5220,6 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:263954"
-    },
-    {
-      "id": "p312841_y5w0y",
-      "cliente": "CARPEL",
-      "lote": "CARPEL 1438 P",
-      "po": "P25B",
-      "of": "263958",
-      "oc": "8",
-      "dataPedido": "27/11/2026",
-      "ml": 233.3,
-      "kg": 91.8,
-      "qtdePedido": 1000.0,
-      "largura": 0.41,
-      "comprimento": 0.7,
-      "vinco": "30x350x30",
-      "bobina": 1250.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263958"
     },
     {
       "id": "p2232_9hd89",
@@ -31731,6 +31691,54 @@
       "chapasProduzidas": 1100,
       "chapasPedido": 1100,
       "saldoChapas": 0
+    },
+    {
+      "id": "p729829_295mh",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY EMBALAGENS 1424",
+      "po": "P25B",
+      "of": "263816",
+      "oc": "271126",
+      "dataPedido": "27/11/2026",
+      "ml": 211.5,
+      "kg": 84.1,
+      "qtdePedido": 500.0,
+      "largura": 0.414,
+      "comprimento": 1.269,
+      "vinco": "153x108x153",
+      "bobina": 1300.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263816",
+      "dataProduzido": "2026-12-04T12:00:00Z",
+      "chapasProduzidas": 570,
+      "chapasPedido": 500,
+      "saldoChapas": 70
+    },
+    {
+      "id": "p312841_y5w0y",
+      "cliente": "CARPEL",
+      "lote": "CARPEL 1438 P",
+      "po": "P25B",
+      "of": "263958",
+      "oc": "8",
+      "dataPedido": "27/11/2026",
+      "ml": 233.3,
+      "kg": 91.8,
+      "qtdePedido": 1000.0,
+      "largura": 0.41,
+      "comprimento": 0.7,
+      "vinco": "30x350x30",
+      "bobina": 1250.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263958",
+      "dataProduzido": "2026-12-04T12:00:00Z",
+      "chapasProduzidas": 1520,
+      "chapasPedido": 1000,
+      "saldoChapas": 520
     }
   ],
   "paradas": [
@@ -31741,7 +31749,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-04T16:11:47.300243Z",
+    "atualizadoEm": "2026-12-04T16:21:51.679236Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -38570,6 +38578,18 @@
           "concluido": true,
           "dataRelatorio": "2026-12-04",
           "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263816",
+          "oc": "271126",
+          "medida": "0,414 X 1,269",
+          "chapasPedido": 500,
+          "chapasProduzidas": 570,
+          "saldo": 70,
+          "pct": 114.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-04",
+          "arquivo": "producao-historico.json (tempo real)"
         }
       ],
       "VÔ CHICO": [
@@ -43388,10 +43408,10 @@
           "oc": "8",
           "medida": "0,410 X 0,700",
           "chapasPedido": 1000,
-          "chapasProduzidas": 760,
-          "saldo": -240,
-          "pct": 76.0,
-          "concluido": false,
+          "chapasProduzidas": 1520,
+          "saldo": 520,
+          "pct": 152.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-04",
           "arquivo": "producao-historico.json (tempo real)"
         },
