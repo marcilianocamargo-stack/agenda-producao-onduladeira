@@ -5002,26 +5002,6 @@
       "chave": "OF:263940"
     },
     {
-      "id": "p505986_l1gi9",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1437 P",
-      "po": "P25B",
-      "of": "263921",
-      "oc": "45",
-      "dataPedido": "29/11/2026",
-      "ml": 1188.0,
-      "kg": 311.7,
-      "qtdePedido": 1100.0,
-      "largura": 0.82,
-      "comprimento": 1.08,
-      "vinco": "100x620x100",
-      "bobina": 850.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263921"
-    },
-    {
       "id": "p304079_jreuj",
       "cliente": "RM EMBALAGENS",
       "lote": "RM EMBALAGENS 1437 P",
@@ -5860,6 +5840,46 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:263990"
+    },
+    {
+      "id": "p449807_ohy4d",
+      "cliente": "FAVINCO EMBALAGENS",
+      "lote": "FAVINCO EMBALAGENS 1444 Pp",
+      "po": "P25B",
+      "of": "263994",
+      "oc": "219",
+      "dataPedido": "04/12/2026",
+      "ml": 1988.0,
+      "kg": 726.5,
+      "qtdePedido": 3500.0,
+      "largura": 0.571,
+      "comprimento": 1.136,
+      "vinco": "68x435x68",
+      "bobina": 1200.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263994"
+    },
+    {
+      "id": "p863701_4bi6q",
+      "cliente": "FAVINCO EMBALAGENS",
+      "lote": "FAVINCO EMBALAGENS 1444 Pp",
+      "po": "P25B",
+      "of": "263995",
+      "oc": "219",
+      "dataPedido": "04/12/2026",
+      "ml": 1190.0,
+      "kg": 559.8,
+      "qtdePedido": 3500.0,
+      "largura": 0.49,
+      "comprimento": 1.02,
+      "vinco": "45x400x45",
+      "bobina": 1500.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263995"
     }
   ],
   "aguardando": [],
@@ -31687,6 +31707,30 @@
       "chapasProduzidas": 1800,
       "chapasPedido": 1800,
       "saldoChapas": 0
+    },
+    {
+      "id": "p505986_l1gi9",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1437 P",
+      "po": "P25B",
+      "of": "263921",
+      "oc": "45",
+      "dataPedido": "29/11/2026",
+      "ml": 1188.0,
+      "kg": 311.7,
+      "qtdePedido": 1100.0,
+      "largura": 0.82,
+      "comprimento": 1.08,
+      "vinco": "100x620x100",
+      "bobina": 850.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263921",
+      "dataProduzido": "2026-12-04T12:00:00Z",
+      "chapasProduzidas": 1100,
+      "chapasPedido": 1100,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -31697,7 +31741,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-04T16:06:47.210410Z",
+    "atualizadoEm": "2026-12-04T16:11:47.300243Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -43340,6 +43384,18 @@
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
+          "of": "263958",
+          "oc": "8",
+          "medida": "0,410 X 0,700",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 760,
+          "saldo": -240,
+          "pct": 76.0,
+          "concluido": false,
+          "dataRelatorio": "2026-12-04",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
           "of": "263959",
           "oc": "8",
           "medida": "0,370 X 1,188",
@@ -52832,10 +52888,10 @@
           "oc": "45",
           "medida": "0,820 X 1,080",
           "chapasPedido": 1100,
-          "chapasProduzidas": 760,
-          "saldo": -340,
-          "pct": 69.1,
-          "concluido": false,
+          "chapasProduzidas": 1100,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-04",
           "arquivo": "producao-historico.json (tempo real)"
         },
