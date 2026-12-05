@@ -5042,26 +5042,6 @@
       "chave": "OF:263978"
     },
     {
-      "id": "p824624_09lq1",
-      "cliente": "CARPEL",
-      "lote": "CARPEL 1438 P",
-      "po": "P25B",
-      "of": "263943",
-      "oc": "8",
-      "dataPedido": "27/11/2026",
-      "ml": 164.0,
-      "kg": 79.3,
-      "qtdePedido": 300.0,
-      "largura": 0.504,
-      "comprimento": 1.64,
-      "vinco": "202x100x202",
-      "bobina": 1550.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263943"
-    },
-    {
       "id": "p346619_ld79n",
       "cliente": "CARTOMIL EMBALAGENS",
       "lote": "CARTOMIL EMBALAGENS 1439",
@@ -31855,6 +31835,30 @@
       "chapasProduzidas": 1565,
       "chapasPedido": 1000,
       "saldoChapas": 565
+    },
+    {
+      "id": "p824624_09lq1",
+      "cliente": "CARPEL",
+      "lote": "CARPEL 1438 P",
+      "po": "P25B",
+      "of": "263943",
+      "oc": "8",
+      "dataPedido": "27/11/2026",
+      "ml": 164.0,
+      "kg": 79.3,
+      "qtdePedido": 300.0,
+      "largura": 0.504,
+      "comprimento": 1.64,
+      "vinco": "202x100x202",
+      "bobina": 1550.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263943",
+      "dataProduzido": "2026-12-04T12:00:00Z",
+      "chapasProduzidas": 355,
+      "chapasPedido": 300,
+      "saldoChapas": 55
     }
   ],
   "paradas": [
@@ -31865,7 +31869,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-04T23:11:43.677990Z",
+    "atualizadoEm": "2026-12-04T23:21:39.719143Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -43443,6 +43447,18 @@
           "chapasProduzidas": 1020,
           "saldo": 20,
           "pct": 102.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-04",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263943",
+          "oc": "8",
+          "medida": "0,504 X 1,640",
+          "chapasPedido": 300,
+          "chapasProduzidas": 355,
+          "saldo": 55,
+          "pct": 118.3,
           "concluido": true,
           "dataRelatorio": "2026-12-04",
           "arquivo": "producao-historico.json (tempo real)"
