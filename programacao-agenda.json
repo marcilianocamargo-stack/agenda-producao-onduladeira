@@ -2482,26 +2482,6 @@
       "chave": "OF:213332"
     },
     {
-      "id": "p723499_rn4x9",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1399",
-      "po": "P50D",
-      "of": "263669",
-      "oc": "39",
-      "dataPedido": "24/11/2026",
-      "ml": 372.6,
-      "kg": 314.7,
-      "qtdePedido": 180.0,
-      "largura": 1.57,
-      "comprimento": 2.07,
-      "vinco": "x",
-      "bobina": 1600.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263669"
-    },
-    {
       "id": "p409668_ecjpz",
       "cliente": "RM EMBALAGENS",
       "lote": "RM EMBALAGENS 1399",
@@ -32284,9 +32264,9 @@
       "valor": 0.0,
       "chave": "OF:263725",
       "dataProduzido": "2026-12-07T12:00:00Z",
-      "chapasProduzidas": 1151,
+      "chapasProduzidas": 1291,
       "chapasPedido": 550,
-      "saldoChapas": 601
+      "saldoChapas": 741
     },
     {
       "id": "p750665_6eh5p",
@@ -32311,6 +32291,30 @@
       "chapasProduzidas": 1230,
       "chapasPedido": 450,
       "saldoChapas": 780
+    },
+    {
+      "id": "p723499_rn4x9",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1399",
+      "po": "P50D",
+      "of": "263669",
+      "oc": "39",
+      "dataPedido": "24/11/2026",
+      "ml": 372.6,
+      "kg": 314.7,
+      "qtdePedido": 180.0,
+      "largura": 1.57,
+      "comprimento": 2.07,
+      "vinco": "x",
+      "bobina": 1600.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263669",
+      "dataProduzido": "2026-12-07T12:00:00Z",
+      "chapasProduzidas": 195,
+      "chapasPedido": 180,
+      "saldoChapas": 15
     }
   ],
   "paradas": [
@@ -32321,7 +32325,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-07T19:26:47.181625Z",
+    "atualizadoEm": "2026-12-07T19:36:41.953748Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -41846,9 +41850,9 @@
           "oc": "1974",
           "medida": "1,567 X 1,166",
           "chapasPedido": 550,
-          "chapasProduzidas": 1151,
-          "saldo": 601,
-          "pct": 209.3,
+          "chapasProduzidas": 1291,
+          "saldo": 741,
+          "pct": 234.7,
           "concluido": true,
           "dataRelatorio": "2026-12-07",
           "arquivo": "producao-historico.json (tempo real)"
@@ -53701,6 +53705,18 @@
           "pct": 100.0,
           "concluido": true,
           "dataRelatorio": "2026-12-04",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263669",
+          "oc": "39",
+          "medida": "1,570 X 2,070",
+          "chapasPedido": 180,
+          "chapasProduzidas": 195,
+          "saldo": 15,
+          "pct": 108.3,
+          "concluido": true,
+          "dataRelatorio": "2026-12-07",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
