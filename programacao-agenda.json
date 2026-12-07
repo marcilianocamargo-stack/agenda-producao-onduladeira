@@ -5622,6 +5622,26 @@
       "chave": "OF:263995"
     },
     {
+      "id": "p235347_aw8tx",
+      "cliente": "FAVINCO EMBALAGENS",
+      "lote": "FAVINCO EMBALAGENS 1444 Pp",
+      "po": "P50D",
+      "of": "264009",
+      "oc": "220",
+      "dataPedido": "04/12/2026",
+      "ml": 330.4,
+      "kg": 280.5,
+      "qtdePedido": 530.0,
+      "largura": 0.526,
+      "comprimento": 1.87,
+      "vinco": "133x260x133",
+      "bobina": 1600.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264009"
+    },
+    {
       "id": "p548028_021lu",
       "cliente": "STAR VALE CARTONAGEM",
       "lote": "STAR VALE CARTONAGEM 1451",
@@ -32053,7 +32073,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-07T10:51:46.595166Z",
+    "atualizadoEm": "2026-12-07T11:26:48.925412Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
