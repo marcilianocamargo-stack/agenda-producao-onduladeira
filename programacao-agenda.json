@@ -32284,9 +32284,9 @@
       "valor": 0.0,
       "chave": "OF:263725",
       "dataProduzido": "2026-12-07T12:00:00Z",
-      "chapasProduzidas": 561,
+      "chapasProduzidas": 836,
       "chapasPedido": 550,
-      "saldoChapas": 11
+      "saldoChapas": 286
     },
     {
       "id": "p750665_6eh5p",
@@ -32321,7 +32321,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-07T19:06:44.450944Z",
+    "atualizadoEm": "2026-12-07T19:21:44.290911Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -41846,9 +41846,9 @@
           "oc": "1974",
           "medida": "1,567 X 1,166",
           "chapasPedido": 550,
-          "chapasProduzidas": 561,
-          "saldo": 11,
-          "pct": 102.0,
+          "chapasProduzidas": 836,
+          "saldo": 286,
+          "pct": 152.0,
           "concluido": true,
           "dataRelatorio": "2026-12-07",
           "arquivo": "producao-historico.json (tempo real)"
