@@ -5722,6 +5722,26 @@
       "chave": "OF:263999"
     },
     {
+      "id": "p714909_k4nyj",
+      "cliente": "STAR VALE CARTONAGEM",
+      "lote": "STAR VALE CARTONAGEM 1451",
+      "po": "P60C",
+      "of": "264011",
+      "oc": "1720",
+      "dataPedido": "07/12/2026",
+      "ml": 2124.0,
+      "kg": 1182.2,
+      "qtdePedido": 1200.0,
+      "largura": 1.265,
+      "comprimento": 1.77,
+      "vinco": "190x885x190",
+      "bobina": 1300.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264011"
+    },
+    {
       "id": "p996408_c7h9r",
       "cliente": "ABAPEL EMBALAGENS",
       "lote": "ABAPEL EMBALAGENS 1452 REP.",
@@ -32097,7 +32117,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-07T15:26:49.071699Z",
+    "atualizadoEm": "2026-12-07T15:51:46.221270Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
