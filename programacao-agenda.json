@@ -2482,26 +2482,6 @@
       "chave": "OF:213332"
     },
     {
-      "id": "p409668_ecjpz",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1399",
-      "po": "P50D",
-      "of": "263670",
-      "oc": "39",
-      "dataPedido": "24/11/2026",
-      "ml": 358.8,
-      "kg": 303.1,
-      "qtdePedido": 230.0,
-      "largura": 1.57,
-      "comprimento": 1.56,
-      "vinco": "x",
-      "bobina": 1600.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:263670"
-    },
-    {
       "id": "p368349_6l4k8",
       "cliente": "RM EMBALAGENS",
       "lote": "RM EMBALAGENS 1399",
@@ -32315,6 +32295,30 @@
       "chapasProduzidas": 195,
       "chapasPedido": 180,
       "saldoChapas": 15
+    },
+    {
+      "id": "p409668_ecjpz",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1399",
+      "po": "P50D",
+      "of": "263670",
+      "oc": "39",
+      "dataPedido": "24/11/2026",
+      "ml": 358.8,
+      "kg": 303.1,
+      "qtdePedido": 230.0,
+      "largura": 1.57,
+      "comprimento": 1.56,
+      "vinco": "x",
+      "bobina": 1600.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:263670",
+      "dataProduzido": "2026-12-07T12:00:00Z",
+      "chapasProduzidas": 370,
+      "chapasPedido": 230,
+      "saldoChapas": 140
     }
   ],
   "paradas": [
@@ -32325,7 +32329,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-07T19:41:45.817142Z",
+    "atualizadoEm": "2026-12-07T19:46:44.205740Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -53724,9 +53728,21 @@
           "oc": "39",
           "medida": "1,570 X 1,560",
           "chapasPedido": 230,
+          "chapasProduzidas": 370,
+          "saldo": 140,
+          "pct": 160.9,
+          "concluido": true,
+          "dataRelatorio": "2026-12-07",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263675",
+          "oc": "39",
+          "medida": "1,462 X 2,390",
+          "chapasPedido": 200,
           "chapasProduzidas": 175,
-          "saldo": -55,
-          "pct": 76.1,
+          "saldo": -25,
+          "pct": 87.5,
           "concluido": false,
           "dataRelatorio": "2026-12-07",
           "arquivo": "producao-historico.json (tempo real)"
