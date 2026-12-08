@@ -5502,26 +5502,6 @@
       "chave": "OF:263995"
     },
     {
-      "id": "p307108_b053n",
-      "cliente": "FAVINCO EMBALAGENS",
-      "lote": "FAVINCO EMBALAGENS 1444 Pp",
-      "po": "P25B",
-      "of": "264010",
-      "oc": "223",
-      "dataPedido": "07/12/2026",
-      "ml": 2073.3,
-      "kg": 1033.0,
-      "qtdePedido": 5000.0,
-      "largura": 0.519,
-      "comprimento": 1.244,
-      "vinco": "128x263x128",
-      "bobina": 1600.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264010"
-    },
-    {
       "id": "p548028_021lu",
       "cliente": "STAR VALE CARTONAGEM",
       "lote": "STAR VALE CARTONAGEM 1451",
@@ -32371,6 +32351,30 @@
       "chapasProduzidas": 3600,
       "chapasPedido": 3500,
       "saldoChapas": 100
+    },
+    {
+      "id": "p307108_b053n",
+      "cliente": "FAVINCO EMBALAGENS",
+      "lote": "FAVINCO EMBALAGENS 1444 Pp",
+      "po": "P25B",
+      "of": "264010",
+      "oc": "223",
+      "dataPedido": "07/12/2026",
+      "ml": 2073.3,
+      "kg": 1033.0,
+      "qtdePedido": 5000.0,
+      "largura": 0.519,
+      "comprimento": 1.244,
+      "vinco": "128x263x128",
+      "bobina": 1600.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264010",
+      "dataProduzido": "2026-12-08T12:00:00Z",
+      "chapasProduzidas": 4575,
+      "chapasPedido": 5000,
+      "saldoChapas": -425
     }
   ],
   "paradas": [
@@ -32381,7 +32385,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-08T12:01:51.678296Z",
+    "atualizadoEm": "2026-12-08T13:41:52.788999Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -46786,10 +46790,10 @@
           "oc": "223",
           "medida": "0,519 X 1,244",
           "chapasPedido": 5000,
-          "chapasProduzidas": 3800,
-          "saldo": -1200,
-          "pct": 76.0,
-          "concluido": false,
+          "chapasProduzidas": 4575,
+          "saldo": -425,
+          "pct": 91.5,
+          "concluido": true,
           "dataRelatorio": "2026-12-08",
           "arquivo": "producao-historico.json (tempo real)"
         },
