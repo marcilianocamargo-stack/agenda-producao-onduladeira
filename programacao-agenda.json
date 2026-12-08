@@ -5780,6 +5780,26 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264008"
+    },
+    {
+      "id": "p53435_7igy3",
+      "cliente": "IPE EMBALAGENS",
+      "lote": "IPE EMBALAGENS 1460 P",
+      "po": "P55D",
+      "of": "264022",
+      "oc": "2001",
+      "dataPedido": "01/12/2026",
+      "ml": 676.3,
+      "kg": 533.2,
+      "qtdePedido": 450.0,
+      "largura": 1.388,
+      "comprimento": 1.503,
+      "vinco": "187x1014x187",
+      "bobina": 1450.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264022"
     }
   ],
   "aguardando": [],
@@ -32385,7 +32405,7 @@
     "2026-10-12"
   ],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-08T13:51:50.521634Z",
+    "atualizadoEm": "2026-12-08T14:41:56.102692Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -54786,6 +54806,18 @@
           "saldo": 35,
           "pct": 101.6,
           "concluido": true,
+          "dataRelatorio": "2026-12-08",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263967",
+          "oc": "8473",
+          "medida": "1,010 X 1,430",
+          "chapasPedido": 3500,
+          "chapasProduzidas": 350,
+          "saldo": -3150,
+          "pct": 10.0,
+          "concluido": false,
           "dataRelatorio": "2026-12-08",
           "arquivo": "producao-historico.json (tempo real)"
         }
