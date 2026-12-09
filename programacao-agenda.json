@@ -1082,26 +1082,6 @@
       "chave": "OF:263928"
     },
     {
-      "id": "p388681_3pi3e",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1437 P",
-      "po": "P50D",
-      "of": "263929",
-      "oc": "45",
-      "dataPedido": "29/11/2026",
-      "ml": 774,
-      "kg": 406.4,
-      "qtdePedido": 600,
-      "largura": 0.976,
-      "comprimento": 1.29,
-      "vinco": "53x870x53",
-      "bobina": 1000,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263929"
-    },
-    {
       "id": "p106662_99f0e",
       "cliente": "RM EMBALAGENS",
       "lote": "RM EMBALAGENS 1437 P",
@@ -7739,6 +7719,30 @@
       "chapasProduzidas": 3710,
       "chapasPedido": 3500,
       "saldoChapas": 210
+    },
+    {
+      "id": "p388681_3pi3e",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1437 P",
+      "po": "P50D",
+      "of": "263929",
+      "oc": "45",
+      "dataPedido": "29/11/2026",
+      "ml": 774,
+      "kg": 406.4,
+      "qtdePedido": 600,
+      "largura": 0.976,
+      "comprimento": 1.29,
+      "vinco": "53x870x53",
+      "bobina": 1000,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263929",
+      "dataProduzido": "2026-12-09T12:00:00Z",
+      "chapasProduzidas": 610,
+      "chapasPedido": 600,
+      "saldoChapas": 10
     }
   ],
   "paradas": [
@@ -7750,7 +7754,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-09T15:21:55.423671Z",
+    "atualizadoEm": "2026-12-09T15:31:48.396762Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -29484,6 +29488,18 @@
           "of": "263929",
           "oc": "45",
           "medida": "0,976 X 1,290",
+          "chapasPedido": 600,
+          "chapasProduzidas": 610,
+          "saldo": 10,
+          "pct": 101.7,
+          "concluido": true,
+          "dataRelatorio": "2026-12-09",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263930",
+          "oc": "45",
+          "medida": "0,956 X 1,450",
           "chapasPedido": 600,
           "chapasProduzidas": 450,
           "saldo": -150,
