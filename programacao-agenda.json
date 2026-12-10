@@ -922,26 +922,6 @@
       "chave": "OF:263907"
     },
     {
-      "id": "p538171_7q7r5",
-      "cliente": "SÃO MIGUEL",
-      "lote": "SÃO MIGUEL 1436",
-      "po": "PW40B",
-      "of": "263908",
-      "oc": "410",
-      "dataPedido": "02/12/2026",
-      "ml": 345,
-      "kg": 176.3,
-      "qtdePedido": 2000,
-      "largura": 0.35,
-      "comprimento": 0.69,
-      "vinco": "x",
-      "bobina": 1450,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263908"
-    },
-    {
       "id": "p532904_frg34",
       "cliente": "RM EMBALAGENS",
       "lote": "RM EMBALAGENS 1437 P",
@@ -7975,6 +7955,30 @@
       "chapasProduzidas": 640,
       "chapasPedido": 585,
       "saldoChapas": 55
+    },
+    {
+      "id": "p538171_7q7r5",
+      "cliente": "SÃO MIGUEL",
+      "lote": "SÃO MIGUEL 1436",
+      "po": "PW40B",
+      "of": "263908",
+      "oc": "410",
+      "dataPedido": "02/12/2026",
+      "ml": 345,
+      "kg": 176.3,
+      "qtdePedido": 2000,
+      "largura": 0.35,
+      "comprimento": 0.69,
+      "vinco": "x",
+      "bobina": 1450,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263908",
+      "dataProduzido": "2026-12-10T12:00:00Z",
+      "chapasProduzidas": 2095,
+      "chapasPedido": 2000,
+      "saldoChapas": 95
     }
   ],
   "paradas": [
@@ -7986,7 +7990,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-10T15:51:46.900901Z",
+    "atualizadoEm": "2026-12-10T16:06:46.467339Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -15310,6 +15314,18 @@
           "pct": 109.3,
           "concluido": true,
           "dataRelatorio": "2026-11-30",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263908",
+          "oc": "410",
+          "medida": "0,350 X 0,690",
+          "chapasPedido": 2000,
+          "chapasProduzidas": 2095,
+          "saldo": 95,
+          "pct": 104.8,
+          "concluido": true,
+          "dataRelatorio": "2026-12-10",
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
