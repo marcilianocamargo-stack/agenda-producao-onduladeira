@@ -2060,46 +2060,6 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264039"
-    },
-    {
-      "id": "p752277_gb8xn",
-      "cliente": "SEPAC",
-      "lote": "SEPAC 1466 P",
-      "po": "P45B",
-      "of": "264044",
-      "oc": "698",
-      "dataPedido": "10/12/2026",
-      "ml": 112.8,
-      "kg": 58.3,
-      "qtdePedido": 100.0,
-      "largura": 0.708,
-      "comprimento": 2.255,
-      "vinco": "231x246x231",
-      "bobina": 1450.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264044"
-    },
-    {
-      "id": "p549984_5b25g",
-      "cliente": "SEPAC",
-      "lote": "SEPAC 1466 P",
-      "po": "P45B",
-      "of": "264043",
-      "oc": "698",
-      "dataPedido": "10/12/2026",
-      "ml": 107.7,
-      "kg": 54.9,
-      "qtdePedido": 100.0,
-      "largura": 0.698,
-      "comprimento": 2.155,
-      "vinco": "231x236x231",
-      "bobina": 1450.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264043"
     }
   ],
   "aguardando": [],
@@ -7959,6 +7919,54 @@
       "chapasProduzidas": 705,
       "chapasPedido": 700,
       "saldoChapas": 5
+    },
+    {
+      "id": "p752277_gb8xn",
+      "cliente": "SEPAC",
+      "lote": "SEPAC 1466 P",
+      "po": "P45B",
+      "of": "264044",
+      "oc": "698",
+      "dataPedido": "10/12/2026",
+      "ml": 112.8,
+      "kg": 58.3,
+      "qtdePedido": 100.0,
+      "largura": 0.708,
+      "comprimento": 2.255,
+      "vinco": "231x246x231",
+      "bobina": 1450.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264044",
+      "dataProduzido": "2026-12-10T12:00:00Z",
+      "chapasProduzidas": 100,
+      "chapasPedido": 100,
+      "saldoChapas": 0
+    },
+    {
+      "id": "p549984_5b25g",
+      "cliente": "SEPAC",
+      "lote": "SEPAC 1466 P",
+      "po": "P45B",
+      "of": "264043",
+      "oc": "698",
+      "dataPedido": "10/12/2026",
+      "ml": 107.7,
+      "kg": 54.9,
+      "qtdePedido": 100.0,
+      "largura": 0.698,
+      "comprimento": 2.155,
+      "vinco": "231x236x231",
+      "bobina": 1450.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264043",
+      "dataProduzido": "2026-12-10T12:00:00Z",
+      "chapasProduzidas": 140,
+      "chapasPedido": 100,
+      "saldoChapas": 40
     }
   ],
   "paradas": [
@@ -7970,7 +7978,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-10T11:36:44.393228Z",
+    "atualizadoEm": "2026-12-10T11:46:44.389223Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -31446,6 +31454,32 @@
           "pct": 161.4,
           "concluido": true,
           "dataRelatorio": "2026-12-07",
+          "arquivo": "producao-historico.json (tempo real)"
+        }
+      ],
+      "SEPAC": [
+        {
+          "of": "264043",
+          "oc": "698",
+          "medida": "0,698 X 2,155",
+          "chapasPedido": 100,
+          "chapasProduzidas": 140,
+          "saldo": 40,
+          "pct": 140.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-10",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264044",
+          "oc": "698",
+          "medida": "0,708 X 2,255",
+          "chapasPedido": 100,
+          "chapasProduzidas": 100,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-10",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ]
