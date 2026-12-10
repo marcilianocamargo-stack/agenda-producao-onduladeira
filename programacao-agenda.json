@@ -2120,6 +2120,46 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264039"
+    },
+    {
+      "id": "p752277_gb8xn",
+      "cliente": "SEPAC",
+      "lote": "SEPAC 1466 P",
+      "po": "P45B",
+      "of": "264044",
+      "oc": "698",
+      "dataPedido": "10/12/2026",
+      "ml": 112.8,
+      "kg": 58.3,
+      "qtdePedido": 100.0,
+      "largura": 0.708,
+      "comprimento": 2.255,
+      "vinco": "231x246x231",
+      "bobina": 1450.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264044"
+    },
+    {
+      "id": "p549984_5b25g",
+      "cliente": "SEPAC",
+      "lote": "SEPAC 1466 P",
+      "po": "P45B",
+      "of": "264043",
+      "oc": "698",
+      "dataPedido": "10/12/2026",
+      "ml": 107.7,
+      "kg": 54.9,
+      "qtdePedido": 100.0,
+      "largura": 0.698,
+      "comprimento": 2.155,
+      "vinco": "231x236x231",
+      "bobina": 1450.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264043"
     }
   ],
   "aguardando": [],
@@ -7894,7 +7934,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-10T09:21:46.822463Z",
+    "atualizadoEm": "2026-12-10T09:26:45.028312Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
