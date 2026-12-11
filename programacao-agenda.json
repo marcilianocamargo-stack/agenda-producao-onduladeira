@@ -902,26 +902,6 @@
       "chave": "OF:263971"
     },
     {
-      "id": "p22947_ych1r",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1408 P",
-      "po": "P50D",
-      "of": "263972",
-      "oc": "42",
-      "dataPedido": "24/11/2026",
-      "ml": 480,
-      "kg": 309.9,
-      "qtdePedido": 1600,
-      "largura": 0.6,
-      "comprimento": 0.6,
-      "vinco": "60x480x60",
-      "bobina": 1250,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263972"
-    },
-    {
       "id": "p590338_l9dq7",
       "cliente": "ABAPEL EMBALAGENS",
       "lote": "ABAPEL EMBALAGENS 1446",
@@ -8027,6 +8007,30 @@
       "chapasProduzidas": 680,
       "chapasPedido": 660,
       "saldoChapas": 20
+    },
+    {
+      "id": "p22947_ych1r",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1408 P",
+      "po": "P50D",
+      "of": "263972",
+      "oc": "42",
+      "dataPedido": "24/11/2026",
+      "ml": 480,
+      "kg": 309.9,
+      "qtdePedido": 1600,
+      "largura": 0.6,
+      "comprimento": 0.6,
+      "vinco": "60x480x60",
+      "bobina": 1250,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263972",
+      "dataProduzido": "2026-12-11T12:00:00Z",
+      "chapasProduzidas": 1615,
+      "chapasPedido": 1600,
+      "saldoChapas": 15
     }
   ],
   "paradas": [
@@ -8038,7 +8042,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-11T10:11:46.562106Z",
+    "atualizadoEm": "2026-12-11T10:21:49.766346Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -30025,10 +30029,10 @@
           "oc": "42",
           "medida": "0,600 X 0,600",
           "chapasPedido": 1600,
-          "chapasProduzidas": 800,
-          "saldo": -800,
-          "pct": 50.0,
-          "concluido": false,
+          "chapasProduzidas": 1615,
+          "saldo": 15,
+          "pct": 100.9,
+          "concluido": true,
           "dataRelatorio": "2026-12-11",
           "arquivo": "producao-historico.json (tempo real)"
         }
