@@ -682,26 +682,6 @@
       "chave": "OF:264016"
     },
     {
-      "id": "p5372_vycw4",
-      "cliente": "SÃO MIGUEL",
-      "lote": "SÃO MIGUEL 1436",
-      "po": "PW40B",
-      "of": "263909",
-      "oc": "410",
-      "dataPedido": "02/12/2026",
-      "ml": 610,
-      "kg": 271.6,
-      "qtdePedido": 2000,
-      "largura": 0.61,
-      "comprimento": 0.61,
-      "vinco": "x",
-      "bobina": 1250,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263909"
-    },
-    {
       "id": "p872104_bxzm7",
       "cliente": "SÃO MIGUEL",
       "lote": "SÃO MIGUEL 1436",
@@ -8607,6 +8587,30 @@
       "chapasProduzidas": 5120,
       "chapasPedido": 5000,
       "saldoChapas": 120
+    },
+    {
+      "id": "p5372_vycw4",
+      "cliente": "SÃO MIGUEL",
+      "lote": "SÃO MIGUEL 1436",
+      "po": "PW40B",
+      "of": "263909",
+      "oc": "410",
+      "dataPedido": "02/12/2026",
+      "ml": 610,
+      "kg": 271.6,
+      "qtdePedido": 2000,
+      "largura": 0.61,
+      "comprimento": 0.61,
+      "vinco": "x",
+      "bobina": 1250,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263909",
+      "dataProduzido": "2026-12-12T12:00:00Z",
+      "chapasProduzidas": 2000,
+      "chapasPedido": 2000,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -8618,7 +8622,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-12T00:11:42.217083Z",
+    "atualizadoEm": "2026-12-12T00:16:41.895800Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -15997,10 +16001,10 @@
           "oc": "410",
           "medida": "0,610 X 0,610",
           "chapasPedido": 2000,
-          "chapasProduzidas": 1165,
-          "saldo": -835,
-          "pct": 58.2,
-          "concluido": false,
+          "chapasProduzidas": 2000,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-12",
           "arquivo": "producao-historico.json (tempo real)"
         }
