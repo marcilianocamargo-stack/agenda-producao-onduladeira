@@ -682,26 +682,6 @@
       "chave": "OF:264016"
     },
     {
-      "id": "p505278_5jr6j",
-      "cliente": "SÃO MIGUEL",
-      "lote": "SÃO MIGUEL 1436",
-      "po": "P40B",
-      "of": "263910",
-      "oc": "410",
-      "dataPedido": "02/12/2026",
-      "ml": 2750,
-      "kg": 1073.9,
-      "qtdePedido": 5000,
-      "largura": 0.55,
-      "comprimento": 1.1,
-      "vinco": "x",
-      "bobina": 1150,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263910"
-    },
-    {
       "id": "p346619_ld79n",
       "cliente": "CARTOMIL EMBALAGENS",
       "lote": "CARTOMIL EMBALAGENS 1439",
@@ -8615,6 +8595,30 @@
       "chapasProduzidas": 2165,
       "chapasPedido": 2000,
       "saldoChapas": 165
+    },
+    {
+      "id": "p505278_5jr6j",
+      "cliente": "SÃO MIGUEL",
+      "lote": "SÃO MIGUEL 1436",
+      "po": "P40B",
+      "of": "263910",
+      "oc": "410",
+      "dataPedido": "02/12/2026",
+      "ml": 2750,
+      "kg": 1073.9,
+      "qtdePedido": 5000,
+      "largura": 0.55,
+      "comprimento": 1.1,
+      "vinco": "x",
+      "bobina": 1150,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263910",
+      "dataProduzido": "2026-12-12T12:00:00Z",
+      "chapasProduzidas": 5075,
+      "chapasPedido": 5000,
+      "saldoChapas": 75
     }
   ],
   "paradas": [
@@ -8626,7 +8630,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-12T17:31:40.846691Z",
+    "atualizadoEm": "2026-12-12T17:56:44.232261Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -16017,10 +16021,10 @@
           "oc": "410",
           "medida": "0,550 X 1,100",
           "chapasPedido": 5000,
-          "chapasProduzidas": 4270,
-          "saldo": -730,
-          "pct": 85.4,
-          "concluido": false,
+          "chapasProduzidas": 5075,
+          "saldo": 75,
+          "pct": 101.5,
+          "concluido": true,
           "dataRelatorio": "2026-12-12",
           "arquivo": "producao-historico.json (tempo real)"
         },
