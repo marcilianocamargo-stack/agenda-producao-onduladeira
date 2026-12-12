@@ -642,26 +642,6 @@
       "chave": "OF:264018"
     },
     {
-      "id": "p883644_sx95w",
-      "cliente": "IPE EMBALAGENS",
-      "lote": "IPE EMBALAGENS 1433",
-      "po": "P25B",
-      "of": "264019",
-      "oc": "2034",
-      "dataPedido": "07/12/2026",
-      "ml": 666.6,
-      "kg": 238.1,
-      "qtdePedido": 1200,
-      "largura": 0.558,
-      "comprimento": 1.111,
-      "vinco": "x",
-      "bobina": 1150,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:264019"
-    },
-    {
       "id": "p431112_89mys",
       "cliente": "IPE EMBALAGENS",
       "lote": "IPE EMBALAGENS 1433",
@@ -8619,6 +8599,30 @@
       "chapasProduzidas": 5075,
       "chapasPedido": 5000,
       "saldoChapas": 75
+    },
+    {
+      "id": "p883644_sx95w",
+      "cliente": "IPE EMBALAGENS",
+      "lote": "IPE EMBALAGENS 1433",
+      "po": "P25B",
+      "of": "264019",
+      "oc": "2034",
+      "dataPedido": "07/12/2026",
+      "ml": 666.6,
+      "kg": 238.1,
+      "qtdePedido": 1200,
+      "largura": 0.558,
+      "comprimento": 1.111,
+      "vinco": "x",
+      "bobina": 1150,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:264019",
+      "dataProduzido": "2026-12-12T12:00:00Z",
+      "chapasProduzidas": 1245,
+      "chapasPedido": 1200,
+      "saldoChapas": 45
     }
   ],
   "paradas": [
@@ -8630,7 +8634,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-12T17:56:44.232261Z",
+    "atualizadoEm": "2026-12-12T18:11:41.514486Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -18412,6 +18416,18 @@
           "pct": 107.8,
           "concluido": true,
           "dataRelatorio": "2026-12-09",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264019",
+          "oc": "2034",
+          "medida": "0,558 X 1,111",
+          "chapasPedido": 1200,
+          "chapasProduzidas": 1245,
+          "saldo": 45,
+          "pct": 103.8,
+          "concluido": true,
+          "dataRelatorio": "2026-12-12",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
