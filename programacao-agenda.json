@@ -442,26 +442,6 @@
       "chave": "OF:263966"
     },
     {
-      "id": "p992335_dl3kk",
-      "cliente": "IPE EMBALAGENS",
-      "lote": "IPE EMBALAGENS 1433",
-      "po": "P55D",
-      "of": "263964",
-      "oc": "2015",
-      "dataPedido": "02/12/2026",
-      "ml": 714.9,
-      "kg": 449.9,
-      "qtdePedido": 300,
-      "largura": 1.108,
-      "comprimento": 2.383,
-      "vinco": "282x544x282",
-      "bobina": 1150,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263964"
-    },
-    {
       "id": "p851843_ost1b",
       "cliente": "IPE EMBALAGENS",
       "lote": "IPE EMBALAGENS 1433",
@@ -8999,6 +8979,30 @@
       "chapasProduzidas": 3475,
       "chapasPedido": 3300,
       "saldoChapas": 175
+    },
+    {
+      "id": "p992335_dl3kk",
+      "cliente": "IPE EMBALAGENS",
+      "lote": "IPE EMBALAGENS 1433",
+      "po": "P55D",
+      "of": "263964",
+      "oc": "2015",
+      "dataPedido": "02/12/2026",
+      "ml": 714.9,
+      "kg": 449.9,
+      "qtdePedido": 300,
+      "largura": 1.108,
+      "comprimento": 2.383,
+      "vinco": "282x544x282",
+      "bobina": 1150,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263964",
+      "dataProduzido": "2026-12-14T12:00:00Z",
+      "chapasProduzidas": 305,
+      "chapasPedido": 300,
+      "saldoChapas": 5
     }
   ],
   "paradas": [
@@ -9010,7 +9014,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-14T19:36:46.515932Z",
+    "atualizadoEm": "2026-12-14T19:41:46.208380Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -18907,10 +18911,10 @@
           "oc": "2015",
           "medida": "1,108 X 2,383",
           "chapasPedido": 300,
-          "chapasProduzidas": 175,
-          "saldo": -125,
-          "pct": 58.3,
-          "concluido": false,
+          "chapasProduzidas": 305,
+          "saldo": 5,
+          "pct": 101.7,
+          "concluido": true,
           "dataRelatorio": "2026-12-14",
           "arquivo": "producao-historico.json (tempo real)"
         },
