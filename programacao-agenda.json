@@ -422,26 +422,6 @@
       "chave": "OF:263850"
     },
     {
-      "id": "p261761_wt5dv",
-      "cliente": "ABAPEL EMBALAGENS",
-      "lote": "ABAPEL EMBALAGENS 1432",
-      "po": "P25B",
-      "of": "263893",
-      "oc": "8463",
-      "dataPedido": "30/11/2026",
-      "ml": 938.8,
-      "kg": 417,
-      "qtdePedido": 3300,
-      "largura": 0.347,
-      "comprimento": 1.138,
-      "vinco": "111x125x111",
-      "bobina": 1450,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263893"
-    },
-    {
       "id": "p522855_fycfg",
       "cliente": "ABAPEL EMBALAGENS",
       "lote": "ABAPEL EMBALAGENS 1432",
@@ -8995,6 +8975,30 @@
       "chapasProduzidas": 136,
       "chapasPedido": 150,
       "saldoChapas": -14
+    },
+    {
+      "id": "p261761_wt5dv",
+      "cliente": "ABAPEL EMBALAGENS",
+      "lote": "ABAPEL EMBALAGENS 1432",
+      "po": "P25B",
+      "of": "263893",
+      "oc": "8463",
+      "dataPedido": "30/11/2026",
+      "ml": 938.8,
+      "kg": 417,
+      "qtdePedido": 3300,
+      "largura": 0.347,
+      "comprimento": 1.138,
+      "vinco": "111x125x111",
+      "bobina": 1450,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263893",
+      "dataProduzido": "2026-12-10T12:00:00Z",
+      "chapasProduzidas": 3475,
+      "chapasPedido": 3300,
+      "saldoChapas": 175
     }
   ],
   "paradas": [
@@ -9006,7 +9010,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-14T18:01:59.591158Z",
+    "atualizadoEm": "2026-12-14T18:31:58.709696Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -32135,10 +32139,10 @@
           "oc": "8463",
           "medida": "0,925 X 2,268",
           "chapasPedido": 550,
-          "chapasProduzidas": 370,
-          "saldo": -180,
-          "pct": 67.3,
-          "concluido": false,
+          "chapasProduzidas": 570,
+          "saldo": 20,
+          "pct": 103.6,
+          "concluido": true,
           "dataRelatorio": "2026-12-09",
           "arquivo": "producao-historico.json (tempo real)"
         },
@@ -32171,10 +32175,10 @@
           "oc": "8463",
           "medida": "0,347 X 1,138",
           "chapasPedido": 3300,
-          "chapasProduzidas": 2325,
-          "saldo": -975,
-          "pct": 70.5,
-          "concluido": false,
+          "chapasProduzidas": 3475,
+          "saldo": 175,
+          "pct": 105.3,
+          "concluido": true,
           "dataRelatorio": "2026-12-10",
           "arquivo": "producao-historico.json (tempo real)"
         },
