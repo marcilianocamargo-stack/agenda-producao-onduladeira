@@ -462,26 +462,6 @@
       "chave": "OF:264017"
     },
     {
-      "id": "p431112_89mys",
-      "cliente": "IPE EMBALAGENS",
-      "lote": "IPE EMBALAGENS 1433",
-      "po": "P50D",
-      "of": "264016",
-      "oc": "2027",
-      "dataPedido": "07/12/2026",
-      "ml": 94.2,
-      "kg": 55.5,
-      "qtdePedido": 100,
-      "largura": 0.548,
-      "comprimento": 1.883,
-      "vinco": "x",
-      "bobina": 1150,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:264016"
-    },
-    {
       "id": "p346619_ld79n",
       "cliente": "CARTOMIL EMBALAGENS",
       "lote": "CARTOMIL EMBALAGENS 1439",
@@ -9003,6 +8983,30 @@
       "chapasProduzidas": 305,
       "chapasPedido": 300,
       "saldoChapas": 5
+    },
+    {
+      "id": "p431112_89mys",
+      "cliente": "IPE EMBALAGENS",
+      "lote": "IPE EMBALAGENS 1433",
+      "po": "P50D",
+      "of": "264016",
+      "oc": "2027",
+      "dataPedido": "07/12/2026",
+      "ml": 94.2,
+      "kg": 55.5,
+      "qtdePedido": 100,
+      "largura": 0.548,
+      "comprimento": 1.883,
+      "vinco": "x",
+      "bobina": 1150,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:264016",
+      "dataProduzido": "2026-12-14T12:00:00Z",
+      "chapasProduzidas": 155,
+      "chapasPedido": 100,
+      "saldoChapas": 55
     }
   ],
   "paradas": [
@@ -9014,7 +9018,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-14T19:41:46.208380Z",
+    "atualizadoEm": "2026-12-14T19:46:48.603632Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -18914,6 +18918,18 @@
           "chapasProduzidas": 305,
           "saldo": 5,
           "pct": 101.7,
+          "concluido": true,
+          "dataRelatorio": "2026-12-14",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264016",
+          "oc": "2027",
+          "medida": "0,548 X 1,883",
+          "chapasPedido": 100,
+          "chapasProduzidas": 155,
+          "saldo": 55,
+          "pct": 155.0,
           "concluido": true,
           "dataRelatorio": "2026-12-14",
           "arquivo": "producao-historico.json (tempo real)"
