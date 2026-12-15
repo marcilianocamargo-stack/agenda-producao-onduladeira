@@ -882,26 +882,6 @@
       "chave": "OF:264000"
     },
     {
-      "id": "p972591_0klwm",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY BIKE 1464",
-      "po": "P70D",
-      "of": "264035",
-      "oc": "021226",
-      "dataPedido": "02/12/2026",
-      "ml": 1842.4,
-      "kg": 1439.2,
-      "qtdePedido": 1400.0,
-      "largura": 1.236,
-      "comprimento": 1.316,
-      "vinco": "283x670x283",
-      "bobina": 1300.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264035"
-    },
-    {
       "id": "p102594_enjrr",
       "cliente": "HARMONY EMBALAGENS",
       "lote": "HARMONY BIKE 1464",
@@ -9011,6 +8991,30 @@
       "chapasProduzidas": 1050,
       "chapasPedido": 1000,
       "saldoChapas": 50
+    },
+    {
+      "id": "p972591_0klwm",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY BIKE 1464",
+      "po": "P70D",
+      "of": "264035",
+      "oc": "021226",
+      "dataPedido": "02/12/2026",
+      "ml": 1842.4,
+      "kg": 1439.2,
+      "qtdePedido": 1400.0,
+      "largura": 1.236,
+      "comprimento": 1.316,
+      "vinco": "283x670x283",
+      "bobina": 1300.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264035",
+      "dataProduzido": "2026-12-14T12:00:00Z",
+      "chapasProduzidas": 1400,
+      "chapasPedido": 1400,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -9022,7 +9026,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-14T21:11:42.569742Z",
+    "atualizadoEm": "2026-12-14T21:16:48.906292Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -16097,10 +16101,10 @@
           "oc": "021226",
           "medida": "1,236 X 1,316",
           "chapasPedido": 1400,
-          "chapasProduzidas": 1175,
-          "saldo": -225,
-          "pct": 83.9,
-          "concluido": false,
+          "chapasProduzidas": 1400,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-14",
           "arquivo": "producao-historico.json (tempo real)"
         }
