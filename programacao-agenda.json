@@ -1502,26 +1502,6 @@
       "chave": "OF:264076"
     },
     {
-      "id": "p678544_qtyn9",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY REPOSIÇÃO 1473 (2)P",
-      "po": "P55D",
-      "of": "264086",
-      "oc": "081226 REP",
-      "dataPedido": "08/12/2026",
-      "ml": 1899.0,
-      "kg": 1443.2,
-      "qtdePedido": 2000.0,
-      "largura": 0.669,
-      "comprimento": 1.899,
-      "vinco": "158x353x158",
-      "bobina": 1400.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264086"
-    },
-    {
       "id": "p210636_aynss",
       "cliente": "HARMONY EMBALAGENS",
       "lote": "HARMONY EMBALAGENS 1473",
@@ -1580,26 +1560,6 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264090"
-    },
-    {
-      "id": "p196725_zpkea",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY EMBALAGENS 1473",
-      "po": "P55D",
-      "of": "264086",
-      "oc": "081226",
-      "dataPedido": "08/12/2026",
-      "ml": 1899.0,
-      "kg": 1443.2,
-      "qtdePedido": 2000.0,
-      "largura": 0.669,
-      "comprimento": 1.899,
-      "vinco": "158x353x158",
-      "bobina": 1400.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264086"
     },
     {
       "id": "p18855_xfsyl",
@@ -9023,6 +8983,30 @@
       "chapasProduzidas": 2030,
       "chapasPedido": 2000,
       "saldoChapas": 30
+    },
+    {
+      "id": "p678544_qtyn9",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY REPOSIÇÃO 1473 (2)P",
+      "po": "P55D",
+      "of": "264086",
+      "oc": "081226 REP",
+      "dataPedido": "08/12/2026",
+      "ml": 1899.0,
+      "kg": 1443.2,
+      "qtdePedido": 2000.0,
+      "largura": 0.669,
+      "comprimento": 1.899,
+      "vinco": "158x353x158",
+      "bobina": 1400.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264086",
+      "dataProduzido": "2026-12-15T12:00:00Z",
+      "chapasProduzidas": 1800,
+      "chapasPedido": 2000,
+      "saldoChapas": -200
     }
   ],
   "paradas": [
@@ -9034,7 +9018,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-15T09:06:52.176244Z",
+    "atualizadoEm": "2026-12-15T09:21:44.278778Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -16145,10 +16129,10 @@
           "oc": "081226 REP",
           "medida": "0,669 X 1,899",
           "chapasPedido": 2000,
-          "chapasProduzidas": 1200,
-          "saldo": -800,
-          "pct": 60.0,
-          "concluido": false,
+          "chapasProduzidas": 1800,
+          "saldo": -200,
+          "pct": 90.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-15",
           "arquivo": "producao-historico.json (tempo real)"
         }
