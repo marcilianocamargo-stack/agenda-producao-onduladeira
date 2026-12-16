@@ -1422,26 +1422,6 @@
       "chave": "OF:264078"
     },
     {
-      "id": "p829780_x0812",
-      "cliente": "STAR VALE CARTONAGEM",
-      "lote": "STAR VALE CARTONAGEM 1474",
-      "po": "P25B",
-      "of": "264097",
-      "oc": "1720",
-      "dataPedido": "04/12/2026",
-      "ml": 216.0,
-      "kg": 103.7,
-      "qtdePedido": 300.0,
-      "largura": 0.5,
-      "comprimento": 2.16,
-      "vinco": "80x340x80",
-      "bobina": 1550.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264097"
-    },
-    {
       "id": "p738682_aavug",
       "cliente": "TOLECAIXAS",
       "lote": "TOLECAIXAS 1478",
@@ -9175,6 +9155,30 @@
       "chapasProduzidas": 1000,
       "chapasPedido": 1000,
       "saldoChapas": 0
+    },
+    {
+      "id": "p829780_x0812",
+      "cliente": "STAR VALE CARTONAGEM",
+      "lote": "STAR VALE CARTONAGEM 1474",
+      "po": "P25B",
+      "of": "264097",
+      "oc": "1720",
+      "dataPedido": "04/12/2026",
+      "ml": 216.0,
+      "kg": 103.7,
+      "qtdePedido": 300.0,
+      "largura": 0.5,
+      "comprimento": 2.16,
+      "vinco": "80x340x80",
+      "bobina": 1550.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264097",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 330,
+      "chapasPedido": 300,
+      "saldoChapas": 30
     }
   ],
   "paradas": [
@@ -9186,7 +9190,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T10:11:47.267933Z",
+    "atualizadoEm": "2026-12-16T10:16:50.353721Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -33498,6 +33502,18 @@
           "chapasProduzidas": 1005,
           "saldo": 5,
           "pct": 100.5,
+          "concluido": true,
+          "dataRelatorio": "2026-12-16",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264097",
+          "oc": "1720",
+          "medida": "0,500 X 2,160",
+          "chapasPedido": 300,
+          "chapasProduzidas": 330,
+          "saldo": 30,
+          "pct": 110.0,
           "concluido": true,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
