@@ -1540,6 +1540,46 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264107"
+    },
+    {
+      "id": "p151548_y1qan",
+      "cliente": "J FER",
+      "lote": "J FER 1479 P",
+      "po": "P25B",
+      "of": "264110",
+      "oc": "1612WR",
+      "dataPedido": "16/12/2026",
+      "ml": 480.0,
+      "kg": 216.6,
+      "qtdePedido": 400.0,
+      "largura": 1.41,
+      "comprimento": 1.2,
+      "vinco": "x",
+      "bobina": 1450.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264110"
+    },
+    {
+      "id": "p37399_ha08x",
+      "cliente": "J FER",
+      "lote": "J FER 1479 P",
+      "po": "P25B",
+      "of": "264109",
+      "oc": "1612WR",
+      "dataPedido": "16/12/2026",
+      "ml": 416.0,
+      "kg": 146.4,
+      "qtdePedido": 400.0,
+      "largura": 1.1,
+      "comprimento": 1.04,
+      "vinco": "x",
+      "bobina": 1150.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264109"
     }
   ],
   "aguardando": [],
@@ -9138,7 +9178,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T01:42:22.487631Z",
+    "atualizadoEm": "2026-12-16T09:22:02.554179Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -33427,6 +33467,18 @@
           "saldo": 30,
           "pct": 100.7,
           "concluido": true,
+          "dataRelatorio": "2026-12-16",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264095",
+          "oc": "1720",
+          "medida": "1,110 X 1,615",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 335,
+          "saldo": -665,
+          "pct": 33.5,
+          "concluido": false,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
         }
