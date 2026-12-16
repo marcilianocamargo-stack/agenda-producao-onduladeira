@@ -482,46 +482,6 @@
       "chave": "OF:263986"
     },
     {
-      "id": "p938299_u3gi4",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1408 P",
-      "po": "P50D",
-      "of": "263971",
-      "oc": "42",
-      "dataPedido": "24/11/2026",
-      "ml": 705.6,
-      "kg": 304.1,
-      "qtdePedido": 630,
-      "largura": 0.801,
-      "comprimento": 1.12,
-      "vinco": "x",
-      "bobina": 850,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263971"
-    },
-    {
-      "id": "p532101_f0sq1",
-      "cliente": "RM EMBALAGENS",
-      "lote": "RM EMBALAGENS 1408 P",
-      "po": "P50D",
-      "of": "263971",
-      "oc": "42",
-      "dataPedido": "24/11/2026",
-      "ml": 705.6,
-      "kg": 304.1,
-      "qtdePedido": 630,
-      "largura": 0.801,
-      "comprimento": 1.12,
-      "vinco": "x",
-      "bobina": 850,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263971"
-    },
-    {
       "id": "p639321_nkacs",
       "cliente": "HARMONY EMBALAGENS",
       "lote": "HARMONY EMBALAGENS 1449",
@@ -9135,6 +9095,30 @@
       "chapasProduzidas": 4530,
       "chapasPedido": 4500,
       "saldoChapas": 30
+    },
+    {
+      "id": "p938299_u3gi4",
+      "cliente": "RM EMBALAGENS",
+      "lote": "RM EMBALAGENS 1408 P",
+      "po": "P50D",
+      "of": "263971",
+      "oc": "42",
+      "dataPedido": "24/11/2026",
+      "ml": 705.6,
+      "kg": 304.1,
+      "qtdePedido": 630,
+      "largura": 0.801,
+      "comprimento": 1.12,
+      "vinco": "x",
+      "bobina": 850,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263971",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 365,
+      "chapasPedido": 350,
+      "saldoChapas": 15
     }
   ],
   "paradas": [
@@ -9146,7 +9130,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T00:16:40.094854Z",
+    "atualizadoEm": "2026-12-16T00:31:41.389267Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -31594,6 +31578,18 @@
           "pct": 105.0,
           "concluido": true,
           "dataRelatorio": "2026-12-14",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263971",
+          "oc": "42",
+          "medida": "0,801 X 1,120",
+          "chapasPedido": 350,
+          "chapasProduzidas": 365,
+          "saldo": 15,
+          "pct": 104.3,
+          "concluido": true,
+          "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
