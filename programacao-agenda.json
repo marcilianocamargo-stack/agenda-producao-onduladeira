@@ -1442,26 +1442,6 @@
       "chave": "OF:264078"
     },
     {
-      "id": "p303710_vl2c7",
-      "cliente": "STAR VALE CARTONAGEM",
-      "lote": "STAR VALE CARTONAGEM 1474",
-      "po": "P45B",
-      "of": "264095",
-      "oc": "1720",
-      "dataPedido": "04/12/2026",
-      "ml": 1615.0,
-      "kg": 654.3,
-      "qtdePedido": 1000.0,
-      "largura": 1.11,
-      "comprimento": 1.615,
-      "vinco": "70x970x70",
-      "bobina": 1150.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264095"
-    },
-    {
       "id": "p829780_x0812",
       "cliente": "STAR VALE CARTONAGEM",
       "lote": "STAR VALE CARTONAGEM 1474",
@@ -9167,6 +9147,30 @@
       "chapasProduzidas": 1390,
       "chapasPedido": 1300,
       "saldoChapas": 90
+    },
+    {
+      "id": "p303710_vl2c7",
+      "cliente": "STAR VALE CARTONAGEM",
+      "lote": "STAR VALE CARTONAGEM 1474",
+      "po": "P45B",
+      "of": "264095",
+      "oc": "1720",
+      "dataPedido": "04/12/2026",
+      "ml": 1615.0,
+      "kg": 654.3,
+      "qtdePedido": 1000.0,
+      "largura": 1.11,
+      "comprimento": 1.615,
+      "vinco": "70x970x70",
+      "bobina": 1150.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264095",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 1005,
+      "chapasPedido": 1000,
+      "saldoChapas": 5
     }
   ],
   "paradas": [
@@ -9178,7 +9182,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T09:26:43.361355Z",
+    "atualizadoEm": "2026-12-16T09:36:51.319961Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -33475,10 +33479,10 @@
           "oc": "1720",
           "medida": "1,110 X 1,615",
           "chapasPedido": 1000,
-          "chapasProduzidas": 670,
-          "saldo": -330,
-          "pct": 67.0,
-          "concluido": false,
+          "chapasProduzidas": 1005,
+          "saldo": 5,
+          "pct": 100.5,
+          "concluido": true,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
         }
