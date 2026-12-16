@@ -762,26 +762,6 @@
       "chave": "OF:264050"
     },
     {
-      "id": "p581578_2utk3",
-      "cliente": "CARPEL",
-      "lote": "CARPEL 1471",
-      "po": "P25B",
-      "of": "264059",
-      "oc": "9",
-      "dataPedido": "09/12/2026",
-      "ml": 463.3,
-      "kg": 179.7,
-      "qtdePedido": 1000.0,
-      "largura": 0.404,
-      "comprimento": 1.39,
-      "vinco": "127x150x127",
-      "bobina": 1250.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264059"
-    },
-    {
       "id": "p443124_83lz8",
       "cliente": "TRF FOZ",
       "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
@@ -9239,6 +9219,30 @@
       "chapasProduzidas": 610,
       "chapasPedido": 500,
       "saldoChapas": 110
+    },
+    {
+      "id": "p581578_2utk3",
+      "cliente": "CARPEL",
+      "lote": "CARPEL 1471",
+      "po": "P25B",
+      "of": "264059",
+      "oc": "9",
+      "dataPedido": "09/12/2026",
+      "ml": 463.3,
+      "kg": 179.7,
+      "qtdePedido": 1000.0,
+      "largura": 0.404,
+      "comprimento": 1.39,
+      "vinco": "127x150x127",
+      "bobina": 1250.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264059",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 1105,
+      "chapasPedido": 1000,
+      "saldoChapas": 105
     }
   ],
   "paradas": [
@@ -9250,7 +9254,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T17:51:44.221057Z",
+    "atualizadoEm": "2026-12-16T18:06:44.536159Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -21692,6 +21696,18 @@
           "chapasProduzidas": 580,
           "saldo": 80,
           "pct": 116.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-16",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264059",
+          "oc": "9",
+          "medida": "0,404 X 1,390",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 1105,
+          "saldo": 105,
+          "pct": 110.5,
           "concluido": true,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
