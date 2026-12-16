@@ -1480,6 +1480,26 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264110"
+    },
+    {
+      "id": "p789402_3ls96",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY EMBALAGENS 1480 P",
+      "po": "P40B",
+      "of": "264111",
+      "oc": "161226",
+      "dataPedido": "16/12/2026",
+      "ml": 6240.0,
+      "kg": 2414.6,
+      "qtdePedido": 10000.0,
+      "largura": 0.545,
+      "comprimento": 1.248,
+      "vinco": "x",
+      "bobina": 1150.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264111"
     }
   ],
   "aguardando": [],
@@ -9198,7 +9218,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T10:36:44.641366Z",
+    "atualizadoEm": "2026-12-16T11:56:42.446897Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
