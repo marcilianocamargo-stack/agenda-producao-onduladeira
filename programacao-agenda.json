@@ -762,26 +762,6 @@
       "chave": "OF:264050"
     },
     {
-      "id": "p735062_485zr",
-      "cliente": "CARPEL",
-      "lote": "CARPEL 1471",
-      "po": "P25B",
-      "of": "264053",
-      "oc": "9",
-      "dataPedido": "09/12/2026",
-      "ml": 189.2,
-      "kg": 78.3,
-      "qtdePedido": 500.0,
-      "largura": 0.431,
-      "comprimento": 1.135,
-      "vinco": "x",
-      "bobina": 1350.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264053"
-    },
-    {
       "id": "p412002_f5gb4",
       "cliente": "CARPEL",
       "lote": "CARPEL 1471",
@@ -9231,6 +9211,30 @@
       "chapasProduzidas": 3510,
       "chapasPedido": 3500,
       "saldoChapas": 10
+    },
+    {
+      "id": "p735062_485zr",
+      "cliente": "CARPEL",
+      "lote": "CARPEL 1471",
+      "po": "P25B",
+      "of": "264053",
+      "oc": "9",
+      "dataPedido": "09/12/2026",
+      "ml": 189.2,
+      "kg": 78.3,
+      "qtdePedido": 500.0,
+      "largura": 0.431,
+      "comprimento": 1.135,
+      "vinco": "x",
+      "bobina": 1350.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264053",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 580,
+      "chapasPedido": 500,
+      "saldoChapas": 80
     }
   ],
   "paradas": [
@@ -9242,7 +9246,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T17:36:49.824176Z",
+    "atualizadoEm": "2026-12-16T17:41:45.789094Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -21660,6 +21664,18 @@
           "chapasProduzidas": 650,
           "saldo": 150,
           "pct": 130.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-16",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264053",
+          "oc": "9",
+          "medida": "0,431 X 1,135",
+          "chapasPedido": 500,
+          "chapasProduzidas": 580,
+          "saldo": 80,
+          "pct": 116.0,
           "concluido": true,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
