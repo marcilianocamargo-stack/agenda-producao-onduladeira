@@ -1402,26 +1402,6 @@
       "chave": "OF:264078"
     },
     {
-      "id": "p738682_aavug",
-      "cliente": "TOLECAIXAS",
-      "lote": "TOLECAIXAS 1478",
-      "po": "P40B",
-      "of": "264108",
-      "oc": "151226",
-      "dataPedido": "15/12/2026",
-      "ml": 2012.0,
-      "kg": 800.0,
-      "qtdePedido": 4422.0,
-      "largura": 0.56,
-      "comprimento": 0.91,
-      "vinco": "x",
-      "bobina": 1150.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264108"
-    },
-    {
       "id": "p194560_28eg6",
       "cliente": "TOLECAIXAS",
       "lote": "TOLECAIXAS 1478",
@@ -9211,6 +9191,30 @@
       "chapasProduzidas": 10020,
       "chapasPedido": 10000,
       "saldoChapas": 20
+    },
+    {
+      "id": "p738682_aavug",
+      "cliente": "TOLECAIXAS",
+      "lote": "TOLECAIXAS 1478",
+      "po": "P40B",
+      "of": "264108",
+      "oc": "151226",
+      "dataPedido": "15/12/2026",
+      "ml": 2012.0,
+      "kg": 800.0,
+      "qtdePedido": 4422.0,
+      "largura": 0.56,
+      "comprimento": 0.91,
+      "vinco": "x",
+      "bobina": 1150.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264108",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 4495,
+      "chapasPedido": 4422,
+      "saldoChapas": 73
     }
   ],
   "paradas": [
@@ -9222,7 +9226,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T14:16:45.074263Z",
+    "atualizadoEm": "2026-12-16T14:21:45.321324Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -33179,10 +33183,10 @@
           "oc": "151226",
           "medida": "0,560 X 0,910",
           "chapasPedido": 4422,
-          "chapasProduzidas": 3825,
-          "saldo": -597,
-          "pct": 86.5,
-          "concluido": false,
+          "chapasProduzidas": 4495,
+          "saldo": 73,
+          "pct": 101.7,
+          "concluido": true,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
         }
