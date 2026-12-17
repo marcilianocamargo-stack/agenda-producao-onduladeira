@@ -242,26 +242,6 @@
       "chave": "OF:263815"
     },
     {
-      "id": "p464289_itnt8",
-      "cliente": "RR STELLA",
-      "lote": "RR STELLA 1427",
-      "po": "PW50B",
-      "of": "263852",
-      "oc": "1161",
-      "dataPedido": "27/11/2026",
-      "ml": 600,
-      "kg": 357.6,
-      "qtdePedido": 2000,
-      "largura": 0.745,
-      "comprimento": 0.6,
-      "vinco": "x",
-      "bobina": 1550,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263852"
-    },
-    {
       "id": "p413808_dh66t",
       "cliente": "RR STELLA",
       "lote": "RR STELLA 1427",
@@ -9291,6 +9271,30 @@
       "chapasProduzidas": 1330,
       "chapasPedido": 1300,
       "saldoChapas": 30
+    },
+    {
+      "id": "p464289_itnt8",
+      "cliente": "RR STELLA",
+      "lote": "RR STELLA 1427",
+      "po": "PW50B",
+      "of": "263852",
+      "oc": "1161",
+      "dataPedido": "27/11/2026",
+      "ml": 600,
+      "kg": 357.6,
+      "qtdePedido": 2000,
+      "largura": 0.745,
+      "comprimento": 0.6,
+      "vinco": "x",
+      "bobina": 1550,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263852",
+      "dataProduzido": "2026-12-17T12:00:00Z",
+      "chapasProduzidas": 2000,
+      "chapasPedido": 2000,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -9302,7 +9306,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T08:51:52.068044Z",
+    "atualizadoEm": "2026-12-17T09:06:56.586369Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -28754,6 +28758,18 @@
           "chapasProduzidas": 10120,
           "saldo": 120,
           "pct": 101.2,
+          "concluido": true,
+          "dataRelatorio": "2026-12-17",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263852",
+          "oc": "1161",
+          "medida": "0,745 X 0,600",
+          "chapasPedido": 2000,
+          "chapasProduzidas": 2000,
+          "saldo": 0,
+          "pct": 100.0,
           "concluido": true,
           "dataRelatorio": "2026-12-17",
           "arquivo": "producao-historico.json (tempo real)"
