@@ -242,26 +242,6 @@
       "chave": "OF:263815"
     },
     {
-      "id": "p413808_dh66t",
-      "cliente": "RR STELLA",
-      "lote": "RR STELLA 1427",
-      "po": "PW40B",
-      "of": "263849",
-      "oc": "1161",
-      "dataPedido": "27/11/2026",
-      "ml": 624.8,
-      "kg": 335.2,
-      "qtdePedido": 1700,
-      "largura": 0.735,
-      "comprimento": 0.735,
-      "vinco": "x",
-      "bobina": 1500,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263849"
-    },
-    {
       "id": "p535698_y610o",
       "cliente": "RR STELLA",
       "lote": "RR STELLA 1427",
@@ -9375,6 +9355,30 @@
       "chapasProduzidas": 2000,
       "chapasPedido": 2000,
       "saldoChapas": 0
+    },
+    {
+      "id": "p413808_dh66t",
+      "cliente": "RR STELLA",
+      "lote": "RR STELLA 1427",
+      "po": "PW40B",
+      "of": "263849",
+      "oc": "1161",
+      "dataPedido": "27/11/2026",
+      "ml": 624.8,
+      "kg": 335.2,
+      "qtdePedido": 1700,
+      "largura": 0.735,
+      "comprimento": 0.735,
+      "vinco": "x",
+      "bobina": 1500,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263849",
+      "dataProduzido": "2026-12-17T12:00:00Z",
+      "chapasProduzidas": 1700,
+      "chapasPedido": 1700,
+      "saldoChapas": 0
     }
   ],
   "paradas": [
@@ -9386,7 +9390,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T09:16:52.845464Z",
+    "atualizadoEm": "2026-12-17T09:26:52.630174Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -28828,6 +28832,18 @@
           "pct": 71.2,
           "concluido": false,
           "dataRelatorio": "2026-11-11",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263849",
+          "oc": "1161",
+          "medida": "0,735 X 0,735",
+          "chapasPedido": 1700,
+          "chapasProduzidas": 1700,
+          "saldo": 0,
+          "pct": 100.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-17",
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
