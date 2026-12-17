@@ -242,26 +242,6 @@
       "chave": "OF:263815"
     },
     {
-      "id": "p53957_ahdua",
-      "cliente": "RR STELLA",
-      "lote": "RR STELLA 1427",
-      "po": "PW50B",
-      "of": "263850",
-      "oc": "1161",
-      "dataPedido": "27/11/2026",
-      "ml": 890,
-      "kg": 480.6,
-      "qtdePedido": 3000,
-      "largura": 0.45,
-      "comprimento": 0.89,
-      "vinco": "x",
-      "bobina": 1400,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263850"
-    },
-    {
       "id": "p851843_ost1b",
       "cliente": "IPE EMBALAGENS",
       "lote": "IPE EMBALAGENS 1433",
@@ -9531,6 +9511,30 @@
       "chapasProduzidas": 965,
       "chapasPedido": 1000,
       "saldoChapas": -35
+    },
+    {
+      "id": "p53957_ahdua",
+      "cliente": "RR STELLA",
+      "lote": "RR STELLA 1427",
+      "po": "PW50B",
+      "of": "263850",
+      "oc": "1161",
+      "dataPedido": "27/11/2026",
+      "ml": 890,
+      "kg": 480.6,
+      "qtdePedido": 3000,
+      "largura": 0.45,
+      "comprimento": 0.89,
+      "vinco": "x",
+      "bobina": 1400,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263850",
+      "dataProduzido": "2026-12-17T12:00:00Z",
+      "chapasProduzidas": 3045,
+      "chapasPedido": 3000,
+      "saldoChapas": 45
     }
   ],
   "paradas": [
@@ -9542,7 +9546,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T13:31:53.852192Z",
+    "atualizadoEm": "2026-12-17T13:41:55.526063Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -29039,10 +29043,10 @@
           "oc": "1161",
           "medida": "0,450 X 0,890",
           "chapasPedido": 3000,
-          "chapasProduzidas": 1285,
-          "saldo": -1715,
-          "pct": 42.8,
-          "concluido": false,
+          "chapasProduzidas": 3045,
+          "saldo": 45,
+          "pct": 101.5,
+          "concluido": true,
           "dataRelatorio": "2026-12-17",
           "arquivo": "producao-historico.json (tempo real)"
         },
