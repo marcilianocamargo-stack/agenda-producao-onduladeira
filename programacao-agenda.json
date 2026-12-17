@@ -242,26 +242,6 @@
       "chave": "OF:263815"
     },
     {
-      "id": "p535698_y610o",
-      "cliente": "RR STELLA",
-      "lote": "RR STELLA 1427",
-      "po": "PW40B",
-      "of": "263848",
-      "oc": "1161",
-      "dataPedido": "27/11/2026",
-      "ml": 2250,
-      "kg": 936.2,
-      "qtdePedido": 5000,
-      "largura": 0.57,
-      "comprimento": 0.9,
-      "vinco": "x",
-      "bobina": 1200,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263848"
-    },
-    {
       "id": "p53957_ahdua",
       "cliente": "RR STELLA",
       "lote": "RR STELLA 1427",
@@ -9383,6 +9363,30 @@
       "chapasProduzidas": 740,
       "chapasPedido": 730,
       "saldoChapas": 10
+    },
+    {
+      "id": "p535698_y610o",
+      "cliente": "RR STELLA",
+      "lote": "RR STELLA 1427",
+      "po": "PW40B",
+      "of": "263848",
+      "oc": "1161",
+      "dataPedido": "27/11/2026",
+      "ml": 2250,
+      "kg": 936.2,
+      "qtdePedido": 5000,
+      "largura": 0.57,
+      "comprimento": 0.9,
+      "vinco": "x",
+      "bobina": 1200,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263848",
+      "dataProduzido": "2026-12-17T12:00:00Z",
+      "chapasProduzidas": 5045,
+      "chapasPedido": 5000,
+      "saldoChapas": 45
     }
   ],
   "paradas": [
@@ -9394,7 +9398,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T11:16:50.673084Z",
+    "atualizadoEm": "2026-12-17T11:21:52.643006Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -28855,10 +28859,10 @@
           "oc": "1161",
           "medida": "0,570 X 0,900",
           "chapasPedido": 5000,
-          "chapasProduzidas": 4495,
-          "saldo": -505,
-          "pct": 89.9,
-          "concluido": false,
+          "chapasProduzidas": 5045,
+          "saldo": 45,
+          "pct": 100.9,
+          "concluido": true,
           "dataRelatorio": "2026-12-17",
           "arquivo": "producao-historico.json (tempo real)"
         },
