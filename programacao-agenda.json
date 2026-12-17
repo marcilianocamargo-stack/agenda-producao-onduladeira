@@ -302,26 +302,6 @@
       "chave": "OF:263849"
     },
     {
-      "id": "p313979_fg4h5",
-      "cliente": "RR STELLA",
-      "lote": "RR STELLA 1427",
-      "po": "PW50B",
-      "of": "263851",
-      "oc": "1161",
-      "dataPedido": "27/11/2026",
-      "ml": 2500,
-      "kg": 1340,
-      "qtdePedido": 5000,
-      "largura": 0.67,
-      "comprimento": 1,
-      "vinco": "x",
-      "bobina": 1400,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263851"
-    },
-    {
       "id": "p535698_y610o",
       "cliente": "RR STELLA",
       "lote": "RR STELLA 1427",
@@ -9283,6 +9263,30 @@
       "chapasProduzidas": 3050,
       "chapasPedido": 3000,
       "saldoChapas": 50
+    },
+    {
+      "id": "p313979_fg4h5",
+      "cliente": "RR STELLA",
+      "lote": "RR STELLA 1427",
+      "po": "PW50B",
+      "of": "263851",
+      "oc": "1161",
+      "dataPedido": "27/11/2026",
+      "ml": 2500,
+      "kg": 1340,
+      "qtdePedido": 5000,
+      "largura": 0.67,
+      "comprimento": 1,
+      "vinco": "x",
+      "bobina": 1400,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263851",
+      "dataProduzido": "2026-12-17T12:00:00Z",
+      "chapasProduzidas": 9300,
+      "chapasPedido": 10000,
+      "saldoChapas": -700
     }
   ],
   "paradas": [
@@ -9294,7 +9298,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T01:31:44.876243Z",
+    "atualizadoEm": "2026-12-17T01:46:42.301201Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -28743,10 +28747,10 @@
           "oc": "1161",
           "medida": "0,670 X 1,000",
           "chapasPedido": 10000,
-          "chapasProduzidas": 8525,
-          "saldo": -1475,
-          "pct": 85.2,
-          "concluido": false,
+          "chapasProduzidas": 9300,
+          "saldo": -700,
+          "pct": 93.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-17",
           "arquivo": "producao-historico.json (tempo real)"
         }
