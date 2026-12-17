@@ -1102,26 +1102,6 @@
       "chave": "OF:264083"
     },
     {
-      "id": "p951634_lxzfv",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY EMBALAGENS 1473",
-      "po": "P25B",
-      "of": "264082",
-      "oc": "081226",
-      "dataPedido": "08/12/2026",
-      "ml": 707.6,
-      "kg": 275.4,
-      "qtdePedido": 4500.0,
-      "largura": 0.304,
-      "comprimento": 0.629,
-      "vinco": "28x248x28",
-      "bobina": 1250.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264082"
-    },
-    {
       "id": "p667948_ogokl",
       "cliente": "HARMONY EMBALAGENS",
       "lote": "HARMONY EMBALAGENS 1473",
@@ -9271,6 +9251,30 @@
       "chapasProduzidas": 5345,
       "chapasPedido": 5086,
       "saldoChapas": 259
+    },
+    {
+      "id": "p951634_lxzfv",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY EMBALAGENS 1473",
+      "po": "P25B",
+      "of": "264082",
+      "oc": "081226",
+      "dataPedido": "08/12/2026",
+      "ml": 707.6,
+      "kg": 275.4,
+      "qtdePedido": 4500.0,
+      "largura": 0.304,
+      "comprimento": 0.629,
+      "vinco": "28x248x28",
+      "bobina": 1250.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264082",
+      "dataProduzido": "2026-12-16T12:00:00Z",
+      "chapasProduzidas": 4920,
+      "chapasPedido": 4500,
+      "saldoChapas": 420
     }
   ],
   "paradas": [
@@ -9282,7 +9286,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-16T22:41:49.479543Z",
+    "atualizadoEm": "2026-12-16T22:46:49.770121Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -16453,10 +16457,10 @@
           "oc": "081226",
           "medida": "0,304 X 0,629",
           "chapasPedido": 4500,
-          "chapasProduzidas": 3880,
-          "saldo": -620,
-          "pct": 86.2,
-          "concluido": false,
+          "chapasProduzidas": 4920,
+          "saldo": 420,
+          "pct": 109.3,
+          "concluido": true,
           "dataRelatorio": "2026-12-16",
           "arquivo": "producao-historico.json (tempo real)"
         },
