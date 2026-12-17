@@ -1042,26 +1042,6 @@
       "chave": "OF:264115"
     },
     {
-      "id": "p575612_tgqoy",
-      "cliente": "CARPEL",
-      "lote": "CARPEL 1481 P",
-      "po": "P25B",
-      "of": "264112",
-      "oc": "1712WR",
-      "dataPedido": "17/12/2026",
-      "ml": 900.0,
-      "kg": 365.2,
-      "qtdePedido": 1000.0,
-      "largura": 0.634,
-      "comprimento": 1.8,
-      "vinco": "222x190x222",
-      "bobina": 1300.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264112"
-    },
-    {
       "id": "p743919_sdvot",
       "cliente": "CARPEL",
       "lote": "CARPEL 1481 P",
@@ -9387,6 +9367,30 @@
       "chapasProduzidas": 5045,
       "chapasPedido": 5000,
       "saldoChapas": 45
+    },
+    {
+      "id": "p575612_tgqoy",
+      "cliente": "CARPEL",
+      "lote": "CARPEL 1481 P",
+      "po": "P25B",
+      "of": "264112",
+      "oc": "1712WR",
+      "dataPedido": "17/12/2026",
+      "ml": 900.0,
+      "kg": 365.2,
+      "qtdePedido": 1000.0,
+      "largura": 0.634,
+      "comprimento": 1.8,
+      "vinco": "222x190x222",
+      "bobina": 1300.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264112",
+      "dataProduzido": "2026-12-17T12:00:00Z",
+      "chapasProduzidas": 965,
+      "chapasPedido": 1000,
+      "saldoChapas": -35
     }
   ],
   "paradas": [
@@ -9398,7 +9402,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T11:36:59.245579Z",
+    "atualizadoEm": "2026-12-17T11:46:55.250198Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -21945,10 +21949,10 @@
           "oc": "1712WR",
           "medida": "0,634 X 1,800",
           "chapasPedido": 1000,
-          "chapasProduzidas": 670,
-          "saldo": -330,
-          "pct": 67.0,
-          "concluido": false,
+          "chapasProduzidas": 965,
+          "saldo": -35,
+          "pct": 96.5,
+          "concluido": true,
           "dataRelatorio": "2026-12-17",
           "arquivo": "producao-historico.json (tempo real)"
         }
