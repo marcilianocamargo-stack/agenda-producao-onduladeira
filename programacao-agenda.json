@@ -7108,9 +7108,9 @@
       "valor": 0,
       "chave": "OF:263972",
       "dataProduzido": "2026-12-11T12:00:00Z",
-      "chapasProduzidas": 1615,
+      "chapasProduzidas": 1616,
       "chapasPedido": 1600,
-      "saldoChapas": 15
+      "saldoChapas": 16
     },
     {
       "id": "p302513_dblyj",
@@ -9858,7 +9858,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T13:51:51.297616Z",
+    "atualizadoEm": "2026-12-18T14:01:47.663884Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -32801,18 +32801,6 @@
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
-          "of": "263972",
-          "oc": "42",
-          "medida": "0,600 X 0,600",
-          "chapasPedido": 1600,
-          "chapasProduzidas": 1615,
-          "saldo": 15,
-          "pct": 100.9,
-          "concluido": true,
-          "dataRelatorio": "2026-12-11",
-          "arquivo": "producao-historico.json (tempo real)"
-        },
-        {
           "of": "264023",
           "oc": "39",
           "medida": "0,564 X 1,366",
@@ -32844,6 +32832,18 @@
           "chapasProduzidas": 471,
           "saldo": 1,
           "pct": 100.2,
+          "concluido": true,
+          "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263972",
+          "oc": "42",
+          "medida": "0,600 X 0,600",
+          "chapasPedido": 1600,
+          "chapasProduzidas": 1616,
+          "saldo": 16,
+          "pct": 101.0,
           "concluido": true,
           "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
