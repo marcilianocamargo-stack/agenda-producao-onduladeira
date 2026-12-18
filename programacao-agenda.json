@@ -4396,9 +4396,9 @@
       "valor": 0,
       "chave": "OF:263751",
       "dataProduzido": "2026-12-03T12:00:00Z",
-      "chapasProduzidas": 470,
+      "chapasProduzidas": 471,
       "chapasPedido": 470,
-      "saldoChapas": 0
+      "saldoChapas": 1
     },
     {
       "id": "p836186_ktxil",
@@ -9858,7 +9858,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T13:41:49.541930Z",
+    "atualizadoEm": "2026-12-18T13:51:51.297616Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -32357,18 +32357,6 @@
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
-          "of": "263751",
-          "oc": "43",
-          "medida": "0,960 X 2,144",
-          "chapasPedido": 470,
-          "chapasProduzidas": 470,
-          "saldo": 0,
-          "pct": 100.0,
-          "concluido": true,
-          "dataRelatorio": "2026-12-03",
-          "arquivo": "producao-historico.json (tempo real)"
-        },
-        {
           "of": "263924",
           "oc": "45",
           "medida": "0,679 X 1,350",
@@ -32846,6 +32834,18 @@
           "pct": 104.3,
           "concluido": true,
           "dataRelatorio": "2026-12-16",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263751",
+          "oc": "43",
+          "medida": "0,960 X 2,144",
+          "chapasPedido": 470,
+          "chapasProduzidas": 471,
+          "saldo": 1,
+          "pct": 100.2,
+          "concluido": true,
+          "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
