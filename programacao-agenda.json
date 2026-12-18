@@ -10104,9 +10104,9 @@
       "valor": 0.0,
       "chave": "OF:264074",
       "dataProduzido": "2026-12-18T12:00:00Z",
-      "chapasProduzidas": 9300,
+      "chapasProduzidas": 10150,
       "chapasPedido": 10000,
-      "saldoChapas": -700
+      "saldoChapas": 150
     }
   ],
   "paradas": [
@@ -10118,7 +10118,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T19:36:54.078547Z",
+    "atualizadoEm": "2026-12-18T19:46:48.025638Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -35229,9 +35229,9 @@
           "oc": "PARAGUAY",
           "medida": "0,450 X 0,900",
           "chapasPedido": 10000,
-          "chapasProduzidas": 9300,
-          "saldo": -700,
-          "pct": 93.0,
+          "chapasProduzidas": 10150,
+          "saldo": 150,
+          "pct": 101.5,
           "concluido": true,
           "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
