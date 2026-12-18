@@ -9882,7 +9882,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T14:41:46.745340Z",
+    "atualizadoEm": "2026-12-18T14:46:51.750739Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -34924,6 +34924,18 @@
         }
       ],
       "TRF FOZ": [
+        {
+          "of": "264065",
+          "oc": "FOZ",
+          "medida": "0,520 X 1,040",
+          "chapasPedido": 8000,
+          "chapasProduzidas": 3040,
+          "saldo": -4960,
+          "pct": 38.0,
+          "concluido": false,
+          "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
         {
           "of": "264068",
           "oc": "FOZ",
