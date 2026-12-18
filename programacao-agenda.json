@@ -9818,7 +9818,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T10:01:51.331282Z",
+    "atualizadoEm": "2026-12-18T10:06:45.154426Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -25291,9 +25291,9 @@
           "oc": "277",
           "medida": "0,359 X 0,922",
           "chapasPedido": 4000,
-          "chapasProduzidas": 1150,
-          "saldo": -2850,
-          "pct": 28.7,
+          "chapasProduzidas": 2300,
+          "saldo": -1700,
+          "pct": 57.5,
           "concluido": false,
           "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
