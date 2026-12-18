@@ -820,6 +820,26 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264151"
+    },
+    {
+      "id": "p419532_s3dwb",
+      "cliente": "STAR VALE CARTONAGEM",
+      "lote": "STAR VALE CARTONAGEM 1490 P",
+      "po": "P55B",
+      "of": "264153",
+      "oc": "1812WR",
+      "dataPedido": "18/12/2026",
+      "ml": 1308.0,
+      "kg": 465.6,
+      "qtdePedido": 1200.0,
+      "largura": 0.89,
+      "comprimento": 1.09,
+      "vinco": "100x690x100",
+      "bobina": 950.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264153"
     }
   ],
   "aguardando": [],
@@ -9858,7 +9878,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T14:01:47.663884Z",
+    "atualizadoEm": "2026-12-18T14:16:44.006683Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
