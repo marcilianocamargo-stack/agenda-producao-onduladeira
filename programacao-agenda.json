@@ -1000,6 +1000,46 @@
       "precoKg": 0.0,
       "valor": 0.0,
       "chave": "OF:264139"
+    },
+    {
+      "id": "p89206_lj7mu",
+      "cliente": "STAR VALE CARTONAGEM",
+      "lote": "STAR VALE CARTONAGEM 1490 P",
+      "po": "P50B",
+      "of": "264152",
+      "oc": "1812WR",
+      "dataPedido": "18/12/2026",
+      "ml": 1140.0,
+      "kg": 570.6,
+      "qtdePedido": 1000.0,
+      "largura": 1.29,
+      "comprimento": 1.14,
+      "vinco": "110x1070x110",
+      "bobina": 1350.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264152"
+    },
+    {
+      "id": "p854406_p5e5k",
+      "cliente": "STAR VALE CARTONAGEM",
+      "lote": "STAR VALE CARTONAGEM 1490 P",
+      "po": "P50B",
+      "of": "264151",
+      "oc": "1812WR",
+      "dataPedido": "18/12/2026",
+      "ml": 1450.0,
+      "kg": 657.1,
+      "qtdePedido": 1000.0,
+      "largura": 1.168,
+      "comprimento": 1.45,
+      "vinco": "85x998x85",
+      "bobina": 1200.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264151"
     }
   ],
   "aguardando": [],
@@ -9774,7 +9814,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-17T18:46:47.788950Z",
+    "atualizadoEm": "2026-12-18T09:51:45.915630Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
