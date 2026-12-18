@@ -182,26 +182,6 @@
       "chave": "OF:264017"
     },
     {
-      "id": "p413507_0jp72",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY EMBALAGENS 1449",
-      "po": "P50D",
-      "of": "263987",
-      "oc": "021226",
-      "dataPedido": "02/12/2026",
-      "ml": 137.6,
-      "kg": 105.2,
-      "qtdePedido": 350,
-      "largura": 0.474,
-      "comprimento": 1.179,
-      "vinco": "125x224x125",
-      "bobina": 1450,
-      "precoUnit": 0,
-      "precoKg": 0,
-      "valor": 0,
-      "chave": "OF:263987"
-    },
-    {
       "id": "p790286_mlylr",
       "cliente": "STAR VALE CARTONAGEM",
       "lote": "STAR VALE CARTONAGEM 1465",
@@ -9831,6 +9811,30 @@
       "chapasProduzidas": 245,
       "chapasPedido": 200,
       "saldoChapas": 45
+    },
+    {
+      "id": "p413507_0jp72",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY EMBALAGENS 1449",
+      "po": "P50D",
+      "of": "263987",
+      "oc": "021226",
+      "dataPedido": "02/12/2026",
+      "ml": 137.6,
+      "kg": 105.2,
+      "qtdePedido": 350,
+      "largura": 0.474,
+      "comprimento": 1.179,
+      "vinco": "125x224x125",
+      "bobina": 1450,
+      "precoUnit": 0,
+      "precoKg": 0,
+      "valor": 0,
+      "chave": "OF:263987",
+      "dataProduzido": "2026-12-18T12:00:00Z",
+      "chapasProduzidas": 380,
+      "chapasPedido": 350,
+      "saldoChapas": 30
     }
   ],
   "paradas": [
@@ -9842,7 +9846,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T11:46:50.154357Z",
+    "atualizadoEm": "2026-12-18T11:51:48.086379Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -17150,6 +17154,18 @@
           "pct": 113.0,
           "concluido": true,
           "dataRelatorio": "2026-12-17",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "263987",
+          "oc": "021226",
+          "medida": "0,474 X 1,179",
+          "chapasPedido": 350,
+          "chapasProduzidas": 380,
+          "saldo": 30,
+          "pct": 108.6,
+          "concluido": true,
+          "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
