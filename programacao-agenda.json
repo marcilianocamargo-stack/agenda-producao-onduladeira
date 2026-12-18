@@ -522,26 +522,6 @@
       "chave": "OF:264120"
     },
     {
-      "id": "p23847_i0i2g",
-      "cliente": "FAVINCO EMBALAGENS",
-      "lote": "FAVINCO EMBALAGENS 1483 ´P",
-      "po": "P50B",
-      "of": "264117",
-      "oc": "261",
-      "dataPedido": "15/12/2026",
-      "ml": 152.4,
-      "kg": 71.4,
-      "qtdePedido": 670.0,
-      "largura": 0.302,
-      "comprimento": 0.91,
-      "vinco": "100x102x100",
-      "bobina": 1250.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264117"
-    },
-    {
       "id": "p16066_o1ae7",
       "cliente": "VÔ CHICO",
       "lote": "VÔ CHICO 1488 R",
@@ -10107,6 +10087,30 @@
       "chapasProduzidas": 10150,
       "chapasPedido": 10000,
       "saldoChapas": 150
+    },
+    {
+      "id": "p23847_i0i2g",
+      "cliente": "FAVINCO EMBALAGENS",
+      "lote": "FAVINCO EMBALAGENS 1483 ´P",
+      "po": "P50B",
+      "of": "264117",
+      "oc": "261",
+      "dataPedido": "15/12/2026",
+      "ml": 152.4,
+      "kg": 71.4,
+      "qtdePedido": 670.0,
+      "largura": 0.302,
+      "comprimento": 0.91,
+      "vinco": "100x102x100",
+      "bobina": 1250.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264117",
+      "dataProduzido": "2026-12-18T12:00:00Z",
+      "chapasProduzidas": 1075,
+      "chapasPedido": 670,
+      "saldoChapas": 405
     }
   ],
   "paradas": [
@@ -10118,7 +10122,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T19:46:48.025638Z",
+    "atualizadoEm": "2026-12-18T19:51:52.187635Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -25647,6 +25651,18 @@
           "arquivo": "producao-historico.json (tempo real)"
         },
         {
+          "of": "264117",
+          "oc": "261",
+          "medida": "0,302 X 0,910",
+          "chapasPedido": 670,
+          "chapasProduzidas": 1075,
+          "saldo": 405,
+          "pct": 160.4,
+          "concluido": true,
+          "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
           "of": "264118",
           "oc": "262",
           "medida": "0,542 X 1,422",
@@ -35104,6 +35120,18 @@
           "pct": 110.0,
           "concluido": true,
           "dataRelatorio": "2026-12-16",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264153",
+          "oc": "1812WR",
+          "medida": "0,890 X 1,090",
+          "chapasPedido": 1200,
+          "chapasProduzidas": 385,
+          "saldo": -815,
+          "pct": 32.1,
+          "concluido": false,
+          "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
