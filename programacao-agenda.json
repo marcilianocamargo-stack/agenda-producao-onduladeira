@@ -502,26 +502,6 @@
       "chave": "OF:264078"
     },
     {
-      "id": "p151608_ioduq",
-      "cliente": "VÔ CHICO",
-      "lote": "VÔ CHICO 1488 R",
-      "po": "P25B",
-      "of": "264143",
-      "oc": "1712WR",
-      "dataPedido": "17/12/2026",
-      "ml": 250.0,
-      "kg": 116.8,
-      "qtdePedido": 1000.0,
-      "largura": 0.73,
-      "comprimento": 0.5,
-      "vinco": "x",
-      "bobina": 1500.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264143"
-    },
-    {
       "id": "p389343_0loeo",
       "cliente": "PCBOX EMBALAGENS",
       "lote": "PCBOX EMBALAGENS 1487 P",
@@ -10131,6 +10111,30 @@
       "chapasProduzidas": 1020,
       "chapasPedido": 1000,
       "saldoChapas": 20
+    },
+    {
+      "id": "p151608_ioduq",
+      "cliente": "VÔ CHICO",
+      "lote": "VÔ CHICO 1488 R",
+      "po": "P25B",
+      "of": "264143",
+      "oc": "1712WR",
+      "dataPedido": "17/12/2026",
+      "ml": 250.0,
+      "kg": 116.8,
+      "qtdePedido": 1000.0,
+      "largura": 0.73,
+      "comprimento": 0.5,
+      "vinco": "x",
+      "bobina": 1500.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264143",
+      "dataProduzido": "2026-12-18T12:00:00Z",
+      "chapasProduzidas": 1010,
+      "chapasPedido": 1000,
+      "saldoChapas": 10
     }
   ],
   "paradas": [
@@ -10142,7 +10146,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T21:51:55.024140Z",
+    "atualizadoEm": "2026-12-18T22:06:48.138275Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -17666,6 +17670,18 @@
           "chapasProduzidas": 1020,
           "saldo": 20,
           "pct": 102.0,
+          "concluido": true,
+          "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264143",
+          "oc": "1712WR",
+          "medida": "0,730 X 0,500",
+          "chapasPedido": 1000,
+          "chapasProduzidas": 1010,
+          "saldo": 10,
+          "pct": 101.0,
           "concluido": true,
           "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
