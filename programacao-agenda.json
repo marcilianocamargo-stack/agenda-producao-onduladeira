@@ -282,26 +282,6 @@
       "chave": "OF:264039"
     },
     {
-      "id": "p816950_y5a8l",
-      "cliente": "TRF PARAGUAY",
-      "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
-      "po": "P55B",
-      "of": "264073",
-      "oc": "PARAGUAY",
-      "dataPedido": "11/12/2026",
-      "ml": 1000.0,
-      "kg": 600.0,
-      "qtdePedido": 3000.0,
-      "largura": 0.5,
-      "comprimento": 1.0,
-      "vinco": "x",
-      "bobina": 1550.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264073"
-    },
-    {
       "id": "p563573_gj9d1",
       "cliente": "TRF FOZ",
       "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
@@ -10139,6 +10119,30 @@
       "chapasProduzidas": 8010,
       "chapasPedido": 8000,
       "saldoChapas": 10
+    },
+    {
+      "id": "p816950_y5a8l",
+      "cliente": "TRF PARAGUAY",
+      "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
+      "po": "P55B",
+      "of": "264073",
+      "oc": "PARAGUAY",
+      "dataPedido": "11/12/2026",
+      "ml": 1000.0,
+      "kg": 600.0,
+      "qtdePedido": 3000.0,
+      "largura": 0.5,
+      "comprimento": 1.0,
+      "vinco": "x",
+      "bobina": 1550.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264073",
+      "dataProduzido": "2026-12-19T12:00:00Z",
+      "chapasProduzidas": 3035,
+      "chapasPedido": 3000,
+      "saldoChapas": 35
     }
   ],
   "paradas": [
@@ -10150,7 +10154,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T23:46:43.991158Z",
+    "atualizadoEm": "2026-12-19T00:31:47.839897Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -35353,18 +35357,6 @@
       ],
       "TRF PARAGUAY": [
         {
-          "of": "264073",
-          "oc": "PARAGUAY",
-          "medida": "0,500 X 1,000",
-          "chapasPedido": 3000,
-          "chapasProduzidas": 1940,
-          "saldo": -1060,
-          "pct": 64.7,
-          "concluido": false,
-          "dataRelatorio": "2026-12-18",
-          "arquivo": "producao-historico.json (tempo real)"
-        },
-        {
           "of": "264074",
           "oc": "PARAGUAY",
           "medida": "0,450 X 0,900",
@@ -35386,6 +35378,18 @@
           "pct": 105.0,
           "concluido": true,
           "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264073",
+          "oc": "PARAGUAY",
+          "medida": "0,500 X 1,000",
+          "chapasPedido": 3000,
+          "chapasProduzidas": 3035,
+          "saldo": 35,
+          "pct": 101.2,
+          "concluido": true,
+          "dataRelatorio": "2026-12-19",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ]
