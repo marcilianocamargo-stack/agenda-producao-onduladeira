@@ -10146,7 +10146,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T22:06:48.138275Z",
+    "atualizadoEm": "2026-12-18T22:46:53.138098Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -35310,6 +35310,18 @@
         }
       ],
       "TRF CASCAVEL": [
+        {
+          "of": "264069",
+          "oc": "CASCAVEL",
+          "medida": "0,500 X 1,000",
+          "chapasPedido": 8000,
+          "chapasProduzidas": 1165,
+          "saldo": -6835,
+          "pct": 14.6,
+          "concluido": false,
+          "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
         {
           "of": "264070",
           "oc": "CASCAVEL",
