@@ -402,26 +402,6 @@
       "chave": "OF:264089"
     },
     {
-      "id": "p352123_cjc48",
-      "cliente": "HARMONY EMBALAGENS",
-      "lote": "HARMONY EMBALAGENS 1473",
-      "po": "P25B",
-      "of": "264080",
-      "oc": "081226",
-      "dataPedido": "08/12/2026",
-      "ml": 240.1,
-      "kg": 113.9,
-      "qtdePedido": 700.0,
-      "largura": 0.494,
-      "comprimento": 1.029,
-      "vinco": "43x408x43",
-      "bobina": 1550.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264080"
-    },
-    {
       "id": "p478943_4ycq5",
       "cliente": "HARMONY EMBALAGENS",
       "lote": "HARMONY EMBALAGENS 1473",
@@ -10143,6 +10123,30 @@
       "chapasProduzidas": 3035,
       "chapasPedido": 3000,
       "saldoChapas": 35
+    },
+    {
+      "id": "p352123_cjc48",
+      "cliente": "HARMONY EMBALAGENS",
+      "lote": "HARMONY EMBALAGENS 1473",
+      "po": "P25B",
+      "of": "264080",
+      "oc": "081226",
+      "dataPedido": "08/12/2026",
+      "ml": 240.1,
+      "kg": 113.9,
+      "qtdePedido": 700.0,
+      "largura": 0.494,
+      "comprimento": 1.029,
+      "vinco": "43x408x43",
+      "bobina": 1550.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264080",
+      "dataProduzido": "2026-12-19T12:00:00Z",
+      "chapasProduzidas": 740,
+      "chapasPedido": 700,
+      "saldoChapas": 40
     }
   ],
   "paradas": [
@@ -10154,7 +10158,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-19T00:31:47.839897Z",
+    "atualizadoEm": "2026-12-19T00:36:45.806526Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -17534,6 +17538,18 @@
           "pct": 108.0,
           "concluido": true,
           "dataRelatorio": "2026-12-18",
+          "arquivo": "producao-historico.json (tempo real)"
+        },
+        {
+          "of": "264080",
+          "oc": "081226",
+          "medida": "0,494 X 1,029",
+          "chapasPedido": 700,
+          "chapasProduzidas": 740,
+          "saldo": 40,
+          "pct": 105.7,
+          "concluido": true,
+          "dataRelatorio": "2026-12-19",
           "arquivo": "producao-historico.json (tempo real)"
         }
       ],
