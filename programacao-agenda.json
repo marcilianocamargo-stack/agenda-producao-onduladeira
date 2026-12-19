@@ -282,26 +282,6 @@
       "chave": "OF:264039"
     },
     {
-      "id": "p636304_29erx",
-      "cliente": "TRF CASCAVEL",
-      "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
-      "po": "P55B",
-      "of": "264069",
-      "oc": "CASCAVEL",
-      "dataPedido": "11/12/2026",
-      "ml": 2666.7,
-      "kg": 1600.0,
-      "qtdePedido": 8000.0,
-      "largura": 0.5,
-      "comprimento": 1.0,
-      "vinco": "x",
-      "bobina": 1550.0,
-      "precoUnit": 0.0,
-      "precoKg": 0.0,
-      "valor": 0.0,
-      "chave": "OF:264069"
-    },
-    {
       "id": "p816950_y5a8l",
       "cliente": "TRF PARAGUAY",
       "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
@@ -10135,6 +10115,30 @@
       "chapasProduzidas": 1010,
       "chapasPedido": 1000,
       "saldoChapas": 10
+    },
+    {
+      "id": "p636304_29erx",
+      "cliente": "TRF CASCAVEL",
+      "lote": "TRF FOZ - TRF CASCAVEL - TRF PA",
+      "po": "P55B",
+      "of": "264069",
+      "oc": "CASCAVEL",
+      "dataPedido": "11/12/2026",
+      "ml": 2666.7,
+      "kg": 1600.0,
+      "qtdePedido": 8000.0,
+      "largura": 0.5,
+      "comprimento": 1.0,
+      "vinco": "x",
+      "bobina": 1550.0,
+      "precoUnit": 0.0,
+      "precoKg": 0.0,
+      "valor": 0.0,
+      "chave": "OF:264069",
+      "dataProduzido": "2026-12-18T12:00:00Z",
+      "chapasProduzidas": 7760,
+      "chapasPedido": 8000,
+      "saldoChapas": -240
     }
   ],
   "paradas": [
@@ -10146,7 +10150,7 @@
   ],
   "reservasCliente": [],
   "historicoProducao": {
-    "atualizadoEm": "2026-12-18T23:16:50.765009Z",
+    "atualizadoEm": "2026-12-18T23:21:47.798548Z",
     "limiarBaixaPct": 90.0,
     "clientes": {
       "1046 ABAPEL": [
@@ -35315,10 +35319,10 @@
           "oc": "CASCAVEL",
           "medida": "0,500 X 1,000",
           "chapasPedido": 8000,
-          "chapasProduzidas": 5435,
-          "saldo": -2565,
-          "pct": 67.9,
-          "concluido": false,
+          "chapasProduzidas": 7760,
+          "saldo": -240,
+          "pct": 97.0,
+          "concluido": true,
           "dataRelatorio": "2026-12-18",
           "arquivo": "producao-historico.json (tempo real)"
         },
